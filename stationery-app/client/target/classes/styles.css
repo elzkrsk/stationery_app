@@ -1,0 +1,347 @@
+/* ============================================
+   STATIONERY SHOP – Beautiful & Playful Design
+   ============================================ */
+
+/* Цветовая палитра «Канцтовары» */
+:root {
+    -fx-primary: #6C8EEF;          /* пастельно-синий */
+    -fx-primary-dark: #5978D8;
+    -fx-primary-light: #A7C0FF;
+    -fx-secondary: #FF8DA1;        /* нежно-розовый */
+    -fx-danger: #FF6B6B;
+    -fx-success: #6BCB77;
+    -fx-warning: #FFD93D;
+    -fx-info: #74C0E8;
+    -fx-light: #FEF9F2;            /* тёплый почти белый */
+    -fx-light-gray: #F2EFF0;
+    -fx-gray: #E6E1E5;
+    -fx-dark-gray: #B8B0B8;
+    -fx-dark: #4A4A5A;
+    -fx-darker: #2F2F3A;
+    -fx-accent-yellow: #FFE484;    /* цвет стикеров */
+    -fx-accent-mint: #B3F0D4;
+}
+
+/* ============================================
+   GENERAL
+   ============================================ */
+.root {
+    -fx-base: #FFFFFF;
+    -fx-background-color: linear-gradient(to bottom, #FEF9F2, #F9F1FC);
+    -fx-text-fill: #4A4A5A;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+    -fx-font-size: 11px;
+}
+
+.label {
+    -fx-text-fill: #4A4A5A;
+}
+
+/* ============================================
+   TITLES
+   ============================================ */
+.title-large {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2F2F3A;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 2, 0, 0, 2);
+}
+.title-medium {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4A4A5A;
+}
+.title-small {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4A4A5A;
+}
+
+/* ============================================
+   BUTTONS – весёлые и округлые
+   ============================================ */
+.button {
+    -fx-padding: 10px 20px;
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+    -fx-text-fill: white;
+    -fx-background-color: #6C8EEF;
+    -fx-background-radius: 30;
+    -fx-border-radius: 30;
+    -fx-border-color: transparent;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(108,142,239,0.25), 6, 0.1, 0, 3);
+}
+.button:hover {
+    -fx-background-color: #5978D8;
+    -fx-effect: dropshadow(gaussian, rgba(108,142,239,0.45), 10, 0.1, 0, 5);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+.button:pressed {
+    -fx-background-color: #4A68C5;
+    -fx-effect: dropshadow(gaussian, rgba(108,142,239,0.15), 3, 0, 0, 1);
+}
+
+/* Варианты кнопок */
+.button-primary {
+    -fx-background-color: #6C8EEF;
+}
+.button-success {
+    -fx-background-color: #6BCB77;
+}
+.button-danger {
+    -fx-background-color: #FF6B6B;
+}
+.button-warning {
+    -fx-background-color: #FFD93D;
+    -fx-text-fill: #2F2F3A;
+}
+.button-secondary {
+    -fx-background-color: #F2EFF0;
+    -fx-text-fill: #4A4A5A;
+    -fx-border-color: #E6E1E5;
+    -fx-border-width: 1;
+}
+.button-secondary:hover {
+    -fx-background-color: #E6E1E5;
+    -fx-border-color: #B8B0B8;
+}
+
+/* Кнопка с иконкой (например, корзина) */
+.icon-button {
+    -fx-padding: 8px;
+    -fx-background-radius: 50%;
+    -fx-min-width: 40px;
+    -fx-min-height: 40px;
+}
+
+/* ============================================
+   TEXT INPUTS – мягкие, как лист бумаги
+   ============================================ */
+.text-field,
+.password-field,
+.text-area {
+    -fx-padding: 12px 14px;
+    -fx-font-size: 11px;
+    -fx-border-color: #E6E1E5;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #4A4A5A;
+    -fx-effect: innershadow(gaussian, rgba(0,0,0,0.02), 4, 0.1, 0, 2);
+}
+.text-field:focused,
+.password-field:focused,
+.text-area:focused {
+    -fx-border-color: #6C8EEF;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(108,142,239,0.2), 6, 0.1, 0, 2);
+}
+
+/* ============================================
+   COMBO BOX / CHOICE BOX
+   ============================================ */
+.combo-box,
+.choice-box {
+    -fx-border-color: #E6E1E5;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-background-color: #FFFFFF;
+    -fx-padding: 2px;
+}
+.combo-box:focused,
+.choice-box:focused {
+    -fx-border-color: #6C8EEF;
+}
+
+/* ============================================
+   TABLE – стильный список товаров
+   ============================================ */
+.table-view {
+    -fx-border-color: #E6E1E5;
+    -fx-background-color: #FFFFFF;
+    -fx-border-radius: 16;
+    -fx-background-radius: 16;
+    -fx-padding: 0;
+}
+.table-view .column-header-background {
+    -fx-background-color: #FEF9F2;
+    -fx-background-radius: 16 16 0 0;
+    -fx-border-color: #E6E1E5;
+}
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: #E6E1E5 #E6E1E5 #E6E1E5 #E6E1E5;
+    -fx-padding: 12px;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4A4A5A;
+}
+.table-row-cell {
+    -fx-cell-size: 40px;
+    -fx-border-color: #F2EFF0;
+    -fx-border-width: 0 0 1 0;
+}
+.table-row-cell:filled:selected {
+    -fx-background-color: #EDF2FF;
+    -fx-text-fill: #6C8EEF;
+}
+.table-row-cell:filled:selected:focused {
+    -fx-background-color: #6C8EEF;
+    -fx-text-fill: white;
+}
+.table-row-cell:hover {
+    -fx-background-color: #F8F4FF;
+}
+
+/* ============================================
+   PRODUCT CARD (новый класс для витрины)
+   ============================================ */
+.product-card {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #F0EAF0;
+    -fx-border-width: 1;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-padding: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.04), 8, 0.1, 0, 4);
+}
+.product-card:hover {
+    -fx-border-color: #FF8DA1;
+    -fx-effect: dropshadow(gaussian, rgba(108,142,239,0.15), 12, 0.1, 0, 6);
+}
+.product-image {
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 4, 0, 0, 2);
+}
+.price-tag {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2F2F3A;
+    -fx-padding: 4px 12px;
+    -fx-background-color: #FFE484;
+    -fx-background-radius: 20;
+    -fx-alignment: center;
+}
+.category-chip {
+    -fx-font-size: 10px;
+    -fx-background-color: #B3F0D4;
+    -fx-text-fill: #2F6B4F;
+    -fx-padding: 4px 12px;
+    -fx-background-radius: 30;
+    -fx-font-weight: bold;
+}
+
+/* ============================================
+   BADGES – яркие «стикеры»
+   ============================================ */
+.success-badge {
+    -fx-background-color: #C3FDD9;
+    -fx-text-fill: #22863A;
+    -fx-padding: 4px 10px;
+    -fx-background-radius: 12;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+.error-badge {
+    -fx-background-color: #FDEAEA;
+    -fx-text-fill: #922E24;
+    -fx-background-radius: 12;
+    -fx-padding: 4px 10px;
+}
+.warning-badge {
+    -fx-background-color: #FFF3CD;
+    -fx-text-fill: #856404;
+    -fx-background-radius: 12;
+}
+.info-badge {
+    -fx-background-color: #D1ECF1;
+    -fx-text-fill: #0C5460;
+    -fx-background-radius: 12;
+}
+
+/* ============================================
+   SCROLL BARS – ненавязчивые
+   ============================================ */
+.scroll-bar .thumb {
+    -fx-background-color: #D7CDE0;
+    -fx-background-radius: 8;
+}
+.scroll-bar .thumb:hover {
+    -fx-background-color: #BAA8D0;
+}
+
+/* ============================================
+   TAB PANE – вкладки-стикеры
+   ============================================ */
+.tab-pane .tab-header-background {
+    -fx-background-color: #FEF9F2;
+    -fx-border-color: #E6E1E5 #E6E1E5 #E6E1E5 #E6E1E5;
+}
+.tab {
+    -fx-background-color: #FEF9F2;
+    -fx-padding: 12px 24px;
+    -fx-background-radius: 20 20 0 0;
+    -fx-border-color: transparent;
+    -fx-border-width: 0 0 3 0;
+}
+.tab:selected {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #6C8EEF;
+    -fx-border-radius: 20 20 0 0;
+    -fx-background-radius: 20 20 0 0;
+}
+.tab-label {
+    -fx-text-fill: #4A4A5A;
+    -fx-font-weight: 600;
+}
+.tab:selected .tab-label {
+    -fx-text-fill: #6C8EEF;
+}
+
+/* ============================================
+   ДИАЛОГИ – с мягкой шапкой
+   ============================================ */
+.dialog-pane {
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+}
+.dialog-pane .header-panel {
+    -fx-background-color: #6C8EEF;
+    -fx-background-radius: 16 16 0 0;
+    -fx-padding: 20px;
+}
+.dialog-pane .header-panel .label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* ============================================
+   TOOLTIP – «заметка на полях»
+   ============================================ */
+.tooltip {
+    -fx-background-color: #4A4A5A;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 8;
+    -fx-padding: 8px 12px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 6, 0, 0, 3);
+}
+
+/* ============================================
+   РАЗДЕЛИТЕЛИ И МЕНЮ
+   ============================================ */
+.separator {
+    -fx-border-color: #E6E1E5;
+}
+.menu-bar {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E6E1E5;
+}
+.menu:hover,
+.menu-item:hover {
+    -fx-background-color: #EDF2FF;
+    -fx-text-fill: #6C8EEF;
+}
