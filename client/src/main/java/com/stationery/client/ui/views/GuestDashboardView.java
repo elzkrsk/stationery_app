@@ -78,12 +78,11 @@ public class GuestDashboardView extends BaseView {
 
     private void handleConnect() {
         if (serverConnection.isConnected()) {
-            showInfo("Уже подключено к серверу");
+            showInfo("✅ Уже подключено к серверу");
             return;
         }
-
         if (serverConnection.connect()) {
-            showInfo(" Подключено к серверу успешно!");
+            showInfo("✅ Подключено к серверу успешно!");
         } else {
             showError("Не удалось подключиться.\nУбедитесь, что сервер запущен на порту 9090.");
         }

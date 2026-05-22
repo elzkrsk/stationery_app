@@ -71,13 +71,19 @@ public class MainWindow {
     public void onLoginSuccess(User user) {
         this.currentUser = user;
 
-        this.productsView = new ProductsView(serverConnection, user);
+        // Товары и категории — доступны всем
+        this.productsView   = new ProductsView(serverConnection, user);
         this.categoriesView = new CategoriesView(serverConnection, user);
-        this.suppliersView = new SuppliersView(serverConnection, user);
-        this.customersView = new CustomersView(serverConnection, user);
-        this.ordersView = new OrdersView(serverConnection, user);
-        this.reportsView = new ReportsView(serverConnection, user);
 
+        // Остальные вьюхи — только для EMPLOYEE и ADMIN
+        if (user.getRole() != User.Role.GUEST) {
+            this.suppliersView = new SuppliersView(serverConnection, user);
+            this.customersView = new CustomersView(serverConnection, user);
+            this.ordersView    = new OrdersView(serverConnection, user);
+            this.reportsView   = new ReportsView(serverConnection, user);
+        }
+
+        // Пользователи — только ADMIN
         if (user.getRole() == User.Role.ADMIN) {
             this.usersView = new UsersView(serverConnection, user);
         }
@@ -93,19 +99,43 @@ public class MainWindow {
         menuBar.setSpacing(10);
 
         HBox navButtons = new HBox(10);
-        navButtons.getChildren().addAll(
-                createNavButton("Товары", productsView),
-                createNavButton("Категории", categoriesView),
-                createNavButton("Поставщики", suppliersView),
-                createNavButton("Клиенты", customersView),
-                createNavButton("Заказы", ordersView),
-                createNavButton("Отчёты", reportsView)
-        );
 
-        if (user.getRole() == User.Role.ADMIN) {
+        boolean isAdmin    = user.getRole() == User.Role.ADMIN;
+        boolean isEmployee = user.getRole() == User.Role.EMPLOYEE;
+        boolean isGuest    = user.getRole() == User.Role.GUEST;
+
+        // Товары — все роли видят
+        navButtons.getChildren().add(createNavButton("Товары", productsView));
+
+        // Категории — все роли видят (только просмотр)
+        navButtons.getChildren().add(createNavButton("Категории", categoriesView));
+
+        // Поставщики — только EMPLOYEE и ADMIN
+        if (isAdmin || isEmployee) {
+            navButtons.getChildren().add(createNavButton("Поставщики", suppliersView));
+        }
+
+        // Клиенты — только EMPLOYEE и ADMIN
+        if (isAdmin || isEmployee) {
+            navButtons.getChildren().add(createNavButton("Клиенты", customersView));
+        }
+
+        // Заказы — только EMPLOYEE и ADMIN
+        if (isAdmin || isEmployee) {
+            navButtons.getChildren().add(createNavButton("Заказы", ordersView));
+        }
+
+        // Отчёты — только ADMIN
+        if (isAdmin) {
+            navButtons.getChildren().add(createNavButton("Отчёты", reportsView));
+        }
+
+        // Пользователи — только ADMIN
+        if (isAdmin) {
             navButtons.getChildren().add(createNavButton("Пользователи", usersView));
         }
 
+        // Правая часть — имя пользователя и кнопка выхода
         HBox userSection = new HBox(10);
         userSection.setAlignment(Pos.CENTER_RIGHT);
         HBox.setHgrow(userSection, javafx.scene.layout.Priority.ALWAYS);
@@ -118,9 +148,16 @@ public class MainWindow {
         btnLogout.setOnAction(e -> onLogout());
 
         userSection.getChildren().addAll(userLabel, btnLogout);
-
         menuBar.getChildren().addAll(navButtons, userSection);
         return menuBar;
+    }
+    public void showGuestDashboard() {
+        root.setTop(null);
+        root.setCenter(guestDashboardView.getView());
+        stage.setTitle("Магазин канцтоваров — Гостевой режим");
+        currentUser  = null;
+        loginView    = null;
+        registerView = null;
     }
 
     private Button createNavButton(String text, BaseView view) {
@@ -132,11 +169,20 @@ public class MainWindow {
     }
 
     private void onLogout() {
-        serverConnection.disconnect();
+        // Не отключаемся от сервера — только сбрасываем сессию
+        if (serverConnection.isConnected()) {
+            try {
+                serverConnection.sendCommand(com.stationery.protocol.Command.LOGOUT);
+            } catch (Exception ignored) {}
+            serverConnection.clearSession(); // сбросить токен
+        }
         root.setTop(null);
         root.setCenter(guestDashboardView.getView());
         stage.setTitle("Магазин канцтоваров — Гостевой режим");
         currentUser = null;
+        // Сбросить кэшированные вьюхи входа чтобы пересоздались со свежим состоянием
+        loginView    = null;
+        registerView = null;
     }
 
     private void onClose() {

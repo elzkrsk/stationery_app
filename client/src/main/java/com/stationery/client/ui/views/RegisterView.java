@@ -22,53 +22,64 @@ public class RegisterView extends BaseView {
 
     @Override
     public Parent getView() {
-        VBox root = new VBox(25);
+        VBox root = new VBox(20);
         root.setAlignment(Pos.CENTER);
-        root.setPadding(new Insets(40));
+        root.setPadding(new Insets(50));
         root.setStyle("-fx-background-color: #f8fafc;");
 
         Label title = new Label("Регистрация");
-        title.setFont(javafx.scene.text.Font.font("Segoe UI", javafx.scene.text.FontWeight.BOLD, 26));
+        title.setFont(javafx.scene.text.Font.font(
+                "Segoe UI", javafx.scene.text.FontWeight.BOLD, 26));
 
         Label subtitle = new Label("Создание нового аккаунта");
         subtitle.setStyle("-fx-text-fill: #64748b;");
 
-        GridPane form = new GridPane();
-        form.setHgap(15);
-        form.setVgap(15);
-        form.setAlignment(Pos.CENTER);
+        // Форма
+        VBox form = new VBox(15);
+        form.setPadding(new Insets(30));
+        form.setMaxWidth(420);
+        form.setStyle("-fx-background-color: white; -fx-border-color: #e2e8f0; " +
+                "-fx-border-radius: 8; -fx-background-radius: 8;");
 
         TextField tfUsername = new TextField();
         tfUsername.setPromptText("Придумайте логин");
-        tfUsername.setPrefWidth(320);
+        tfUsername.setPrefHeight(38);
 
         PasswordField tfPassword = new PasswordField();
-        tfPassword.setPromptText("Придумайте пароль");
+        tfPassword.setPromptText("Придумайте пароль (мин. 3 символа)");
+        tfPassword.setPrefHeight(38);
 
         TextField tfFullName = new TextField();
         tfFullName.setPromptText("Ваше ФИО");
+        tfFullName.setPrefHeight(38);
 
+        form.getChildren().addAll(
+                new Label("Логин:"),   tfUsername,
+                new Label("Пароль:"),  tfPassword,
+                new Label("ФИО:"),     tfFullName
+        );
+
+        // Кнопка регистрации
         Button btnRegister = new Button("Зарегистрироваться");
-        btnRegister.setStyle("-fx-font-size: 16px; -fx-padding: 12 40; " +
-                "-fx-background-color: #8b5cf6; -fx-text-fill: white; -fx-font-weight: bold;");
-
-        Button btnBack = new Button("← Вернуться ко входу");
-        btnBack.setOnAction(e -> mainWindow.showLoginScreen());
-
-        form.addRow(0, new Label("Логин:"), tfUsername);
-        form.addRow(1, new Label("Пароль:"), tfPassword);
-        form.addRow(2, new Label("ФИО:"), tfFullName);
-
-        VBox box = new VBox(20, title, subtitle, form, btnRegister, btnBack);
-        box.setAlignment(Pos.CENTER);
-
+        btnRegister.setMaxWidth(420);
+        btnRegister.setPrefHeight(42);
+        btnRegister.setStyle("-fx-font-size: 15px; -fx-font-weight: bold; " +
+                "-fx-background-color: #8b5cf6; -fx-text-fill: white; " +
+                "-fx-background-radius: 8; -fx-cursor: hand;");
         btnRegister.setOnAction(e -> handleRegister(
                 tfUsername.getText().trim(),
                 tfPassword.getText(),
                 tfFullName.getText().trim()
         ));
 
-        root.getChildren().add(box);
+        // Кнопка возврата в ГЛАВНОЕ МЕНЮ (не на экран входа)
+        Button btnBack = new Button("← Главное меню");
+        btnBack.setStyle("-fx-font-size: 13px; -fx-padding: 8 20; " +
+                "-fx-background-color: transparent; -fx-text-fill: #64748b; " +
+                "-fx-cursor: hand; -fx-underline: true;");
+        btnBack.setOnAction(e -> mainWindow.showGuestDashboard());
+
+        root.getChildren().addAll(title, subtitle, form, btnRegister, btnBack);
         return root;
     }
 
@@ -77,31 +88,23 @@ public class RegisterView extends BaseView {
             showError("Все поля обязательны для заполнения");
             return;
         }
-
         if (password.length() < 3) {
             showError("Пароль должен содержать минимум 3 символа");
             return;
         }
-
         if (!serverConnection.isConnected()) {
-            showError("Сначала подключитесь к серверу");
+            showError("Сначала подключитесь к серверу.\nВернитесь в главное меню и нажмите «Подключиться к серверу».");
             return;
         }
 
-        try {
-            // По умолчанию регистрируем как EMPLOYEE
-            User newUser = new User(username, password, fullName, User.Role.EMPLOYEE);
+        User newUser = new User(username, password, fullName, User.Role.EMPLOYEE);
+        Response response = serverConnection.sendCommand(Command.REGISTER, newUser);
 
-            Response response = serverConnection.sendCommand(Command.ADD_USER, newUser);
-
-            if (response.isOk()) {
-                showInfo("Регистрация прошла успешно!\n\nТеперь вы можете войти в систему.");
-                mainWindow.showLoginScreen();
-            } else {
-                showError(response.getMessage() != null ? response.getMessage() : "Ошибка регистрации");
-            }
-        } catch (Exception ex) {
-            showError("Ошибка при регистрации: " + ex.getMessage());
+        if (response != null && response.isOk()) {
+            showInfo("Регистрация прошла успешно!\nТеперь вы можете войти в систему.");
+            mainWindow.showLoginScreen(); // после успешной регистрации → на экран входа
+        } else {
+            showError(response != null ? response.getMessage() : "Ошибка соединения");
         }
     }
 

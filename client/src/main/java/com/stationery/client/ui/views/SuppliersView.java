@@ -12,6 +12,7 @@ import com.stationery.model.User;
 import com.stationery.protocol.Command;
 import com.stationery.protocol.Response;
 import java.util.List;
+import java.util.Optional;
 
 public class SuppliersView extends BaseView {
     private VBox root;
@@ -34,6 +35,7 @@ public class SuppliersView extends BaseView {
         HBox controls = createControlPanel();
         table = createTable();
         lblStatus = new Label("Загрузка...");
+        lblStatus.setStyle("-fx-text-fill: #7f8c8d;");
 
         root.getChildren().addAll(title, controls, table, lblStatus);
         VBox.setVgrow(table, Priority.ALWAYS);
@@ -45,128 +47,169 @@ public class SuppliersView extends BaseView {
         panel.setStyle("-fx-border-color: #ecf0f1; -fx-border-radius: 3;");
 
         Button btnRefresh = new Button("Обновить");
-        Button btnAdd = new Button("+ Добавить");
-
+        btnRefresh.setStyle("-fx-padding: 8px 15px;");
         btnRefresh.setOnAction(e -> refresh());
-        btnAdd.setOnAction(e -> handleAdd());
-        if (currentUser.getRole() == User.Role.GUEST) btnAdd.setDisable(true);
+        panel.getChildren().add(btnRefresh);
 
-        panel.getChildren().addAll(btnRefresh, btnAdd);
+        // Кнопка добавления — только ADMIN
+        if (currentUser.getRole() == User.Role.ADMIN) {
+            Button btnAdd = new Button("+ Добавить");
+            btnAdd.setStyle("-fx-padding: 8px 15px; -fx-background-color: #27ae60; -fx-text-fill: white;");
+            btnAdd.setOnAction(e -> showDialog(null));
+            panel.getChildren().add(btnAdd);
+        }
+
         return panel;
     }
 
     private TableView<Supplier> createTable() {
         TableView<Supplier> tv = new TableView<>();
+        tv.setColumnResizePolicy(TableView.CONSTRAINED_RESIZE_POLICY);
 
         TableColumn<Supplier, Integer> colId = new TableColumn<>("ID");
-        colId.setCellValueFactory(c -> new javafx.beans.property.SimpleObjectProperty<>(c.getValue().getId()));
+        colId.setCellValueFactory(c ->
+                new javafx.beans.property.SimpleObjectProperty<>(c.getValue().getId()));
+        colId.setPrefWidth(50);
 
         TableColumn<Supplier, String> colName = new TableColumn<>("Название");
-        colName.setCellValueFactory(c -> new javafx.beans.property.SimpleObjectProperty<>(c.getValue().getName()));
+        colName.setCellValueFactory(c ->
+                new javafx.beans.property.SimpleObjectProperty<>(c.getValue().getName()));
         colName.setPrefWidth(180);
 
         TableColumn<Supplier, String> colPhone = new TableColumn<>("Телефон");
-        colPhone.setCellValueFactory(c -> new javafx.beans.property.SimpleObjectProperty<>(c.getValue().getPhone()));
+        colPhone.setCellValueFactory(c ->
+                new javafx.beans.property.SimpleObjectProperty<>(c.getValue().getPhone()));
+        colPhone.setPrefWidth(130);
 
         TableColumn<Supplier, String> colEmail = new TableColumn<>("Email");
-        colEmail.setCellValueFactory(c -> new javafx.beans.property.SimpleObjectProperty<>(c.getValue().getEmail()));
+        colEmail.setCellValueFactory(c ->
+                new javafx.beans.property.SimpleObjectProperty<>(c.getValue().getEmail()));
+        colEmail.setPrefWidth(160);
 
         TableColumn<Supplier, String> colAddress = new TableColumn<>("Адрес");
-        colAddress.setCellValueFactory(c -> new javafx.beans.property.SimpleObjectProperty<>(c.getValue().getAddress()));
-        colAddress.setPrefWidth(250);
+        colAddress.setCellValueFactory(c ->
+                new javafx.beans.property.SimpleObjectProperty<>(c.getValue().getAddress()));
+        colAddress.setPrefWidth(220);
 
-        TableColumn<Supplier, Void> colActions = new TableColumn<>("Действия");
-        colActions.setCellFactory(col -> new TableCell<>() {
-            private final Button edit = new Button("Изм.");
-            private final Button del = new Button("Удал.");
-            {
-                del.setStyle("-fx-background-color: #e74c3c; -fx-text-fill: white;");
-                edit.setOnAction(e -> handleEdit(getTableRow().getItem()));
-                del.setOnAction(e -> handleDelete(getTableRow().getItem()));
-            }
-            @Override protected void updateItem(Void item, boolean empty) {
-                super.updateItem(item, empty);
-                setGraphic(empty ? null : new HBox(5, edit, del));
-            }
-        });
+        tv.getColumns().addAll(colId, colName, colPhone, colEmail, colAddress);
 
-        tv.getColumns().addAll(colId, colName, colPhone, colEmail, colAddress, colActions);
+        // Колонка действий — только ADMIN
+        if (currentUser.getRole() == User.Role.ADMIN) {
+            TableColumn<Supplier, Void> colActions = new TableColumn<>("Действия");
+            colActions.setPrefWidth(150);
+            colActions.setCellFactory(col -> new TableCell<>() {
+                private final Button btnEdit = new Button("✏ Изменить");
+                private final Button btnDel  = new Button("🗑 Удалить");
+
+                {
+                    btnEdit.setStyle("-fx-background-color: #3498db; -fx-text-fill: white; -fx-padding: 4px 8px;");
+                    btnDel.setStyle("-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-padding: 4px 8px;");
+                    btnEdit.setOnAction(e -> {
+                        Supplier s = getTableRow().getItem();
+                        if (s != null) showDialog(s);
+                    });
+                    btnDel.setOnAction(e -> {
+                        Supplier s = getTableRow().getItem();
+                        if (s != null) handleDelete(s);
+                    });
+                }
+
+                @Override
+                protected void updateItem(Void item, boolean empty) {
+                    super.updateItem(item, empty);
+                    if (empty || getTableRow().getItem() == null) {
+                        setGraphic(null);
+                    } else {
+                        setGraphic(new HBox(5, btnEdit, btnDel));
+                    }
+                }
+            });
+            tv.getColumns().add(colActions);
+        }
+
         return tv;
     }
 
     @Override
     public void refresh() {
         Response r = serverConnection.sendCommand(Command.GET_ALL_SUPPLIERS);
-        if (r.isOk() && r.getData() instanceof List) {
+        if (r != null && r.isOk() && r.getData() instanceof List) {
             ObservableList<Supplier> list = FXCollections.observableArrayList();
-            for (Object o : (List<?>) r.getData()) if (o instanceof Supplier) list.add((Supplier) o);
+            for (Object o : (List<?>) r.getData())
+                if (o instanceof Supplier) list.add((Supplier) o);
             table.setItems(list);
             lblStatus.setText("Поставщиков: " + list.size());
         } else {
-            showError(r.getMessage());
+            lblStatus.setText("Ошибка загрузки");
+            if (r != null) showError(r.getMessage());
         }
     }
 
-    private void handleAdd() { if (hasPermission()) showDialog(null); }
-    private void handleEdit(Supplier s) { if (hasPermission() && s != null) showDialog(s); }
-
     private void handleDelete(Supplier s) {
-        if (!hasPermission() || s == null) return;
-        if (showConfirmation("Удалить поставщика " + s.getName() + "?")) {
+        if (showConfirmation("Удалить поставщика «" + s.getName() + "»?")) {
             Response r = serverConnection.sendCommand(Command.DELETE_SUPPLIER, s.getId());
-            if (r.isOk()) { showInfo("Удалено"); refresh(); }
-            else showError(r.getMessage());
+            if (r != null && r.isOk()) {
+                showInfo("Поставщик удалён");
+                refresh();
+            } else {
+                showError(r != null ? r.getMessage() : "Ошибка соединения");
+            }
         }
     }
 
     private void showDialog(Supplier supplier) {
         Dialog<Supplier> dialog = new Dialog<>();
         dialog.setTitle(supplier == null ? "Новый поставщик" : "Редактировать поставщика");
+        dialog.setHeaderText(supplier == null ? "Заполните данные поставщика" : "Измените данные поставщика");
 
         GridPane grid = new GridPane();
-        grid.setHgap(10); grid.setVgap(10); grid.setPadding(new Insets(20));
+        grid.setHgap(10);
+        grid.setVgap(10);
+        grid.setPadding(new Insets(20));
 
-        TextField tfName = new TextField(supplier != null ? supplier.getName() : "");
-        TextField tfPhone = new TextField(supplier != null ? supplier.getPhone() : "");
-        TextField tfEmail = new TextField(supplier != null ? supplier.getEmail() : "");
+        TextField tfName    = new TextField(supplier != null ? supplier.getName()    : "");
+        TextField tfPhone   = new TextField(supplier != null ? supplier.getPhone()   : "");
+        TextField tfEmail   = new TextField(supplier != null ? supplier.getEmail()   : "");
         TextField tfAddress = new TextField(supplier != null ? supplier.getAddress() : "");
 
+        tfName.setPrefWidth(250);
+        tfPhone.setPrefWidth(250);
+        tfEmail.setPrefWidth(250);
+        tfAddress.setPrefWidth(250);
+
         grid.addRow(0, new Label("Название:"), tfName);
-        grid.addRow(1, new Label("Телефон:"), tfPhone);
-        grid.addRow(2, new Label("Email:"), tfEmail);
-        grid.addRow(3, new Label("Адрес:"), tfAddress);
+        grid.addRow(1, new Label("Телефон:"),  tfPhone);
+        grid.addRow(2, new Label("Email:"),    tfEmail);
+        grid.addRow(3, new Label("Адрес:"),    tfAddress);
 
         dialog.getDialogPane().setContent(grid);
         dialog.getDialogPane().getButtonTypes().addAll(ButtonType.OK, ButtonType.CANCEL);
 
-        dialog.setResultConverter(btn -> btn == ButtonType.OK ?
-                createSupplierFromFields(tfName, tfPhone, tfEmail, tfAddress, supplier) : null);
+        dialog.setResultConverter(btn -> {
+            if (btn == ButtonType.OK) {
+                Supplier s = supplier != null ? supplier : new Supplier();
+                s.setName(tfName.getText().trim());
+                s.setPhone(tfPhone.getText().trim());
+                s.setEmail(tfEmail.getText().trim());
+                s.setAddress(tfAddress.getText().trim());
+                return s;
+            }
+            return null;
+        });
 
-        dialog.showAndWait().ifPresent(s -> {
-            Response r = supplier == null ?
-                    serverConnection.sendCommand(Command.ADD_SUPPLIER, s) :
-                    serverConnection.sendCommand(Command.UPDATE_SUPPLIER, s);
-            if (r.isOk()) { showInfo("Сохранено"); refresh(); }
-            else showError(r.getMessage());
+        Optional<Supplier> result = dialog.showAndWait();
+        result.ifPresent(s -> {
+            Command cmd = supplier == null ? Command.ADD_SUPPLIER : Command.UPDATE_SUPPLIER;
+            Response r  = serverConnection.sendCommand(cmd, s);
+            if (r != null && r.isOk()) {
+                showInfo(supplier == null ? "Поставщик добавлен" : "Поставщик обновлён");
+                refresh();
+            } else {
+                showError(r != null ? r.getMessage() : "Ошибка соединения");
+            }
         });
     }
 
-    private Supplier createSupplierFromFields(TextField n, TextField p, TextField e, TextField a, Supplier existing) {
-        Supplier s = existing != null ? existing : new Supplier();
-        s.setName(n.getText());
-        s.setPhone(p.getText());
-        s.setEmail(e.getText());
-        s.setAddress(a.getText());
-        return s;
-    }
-
-    private boolean hasPermission() {
-        if (currentUser.getRole() == User.Role.GUEST) {
-            showError("Недостаточно прав");
-            return false;
-        }
-        return true;
-    }
-
-    @Override public Parent getView() { return root; }
+    @Override
+    public Parent getView() { return root; }
 }

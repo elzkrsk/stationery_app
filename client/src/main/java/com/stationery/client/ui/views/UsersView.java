@@ -116,7 +116,82 @@ public class UsersView extends BaseView {
     }
 
     private void handleAdd() {
-        showError("Добавление нового пользователя через клиент пока не реализовано.\nИспользуйте SQL или серверную консоль.");
+        Dialog<User> dialog = new Dialog<>();
+        dialog.setTitle("Новый пользователь");
+        dialog.setHeaderText("Заполните данные нового пользователя");
+
+        GridPane grid = new GridPane();
+        grid.setHgap(10);
+        grid.setVgap(10);
+        grid.setPadding(new Insets(20));
+
+        TextField     tfUsername = new TextField();
+        tfUsername.setPromptText("Логин");
+        tfUsername.setPrefWidth(250);
+
+        PasswordField tfPassword = new PasswordField();
+        tfPassword.setPromptText("Пароль (мин. 3 символа)");
+        tfPassword.setPrefWidth(250);
+
+        TextField     tfFullName = new TextField();
+        tfFullName.setPromptText("Полное имя");
+        tfFullName.setPrefWidth(250);
+
+        ComboBox<User.Role> cbRole = new ComboBox<>();
+        cbRole.getItems().addAll(User.Role.values());
+        cbRole.setValue(User.Role.EMPLOYEE);
+        cbRole.setPrefWidth(250);
+
+        CheckBox cbActive = new CheckBox("Активен");
+        cbActive.setSelected(true);
+
+        grid.addRow(0, new Label("Логин:"),  tfUsername);
+        grid.addRow(1, new Label("Пароль:"), tfPassword);
+        grid.addRow(2, new Label("ФИО:"),    tfFullName);
+        grid.addRow(3, new Label("Роль:"),   cbRole);
+        grid.addRow(4, new Label(""),        cbActive);
+
+        dialog.getDialogPane().setContent(grid);
+        dialog.getDialogPane().getButtonTypes().addAll(ButtonType.OK, ButtonType.CANCEL);
+
+        // Кнопка OK неактивна пока поля пустые
+        Button okBtn = (Button) dialog.getDialogPane().lookupButton(ButtonType.OK);
+        okBtn.setDisable(true);
+        tfUsername.textProperty().addListener((obs, o, n) ->
+                okBtn.setDisable(n.trim().isEmpty() || tfPassword.getText().isEmpty() || tfFullName.getText().trim().isEmpty()));
+        tfPassword.textProperty().addListener((obs, o, n) ->
+                okBtn.setDisable(tfUsername.getText().trim().isEmpty() || n.isEmpty() || tfFullName.getText().trim().isEmpty()));
+        tfFullName.textProperty().addListener((obs, o, n) ->
+                okBtn.setDisable(tfUsername.getText().trim().isEmpty() || tfPassword.getText().isEmpty() || n.trim().isEmpty()));
+
+        dialog.setResultConverter(btn -> {
+            if (btn == ButtonType.OK) {
+                if (tfPassword.getText().length() < 3) {
+                    showError("Пароль должен содержать минимум 3 символа");
+                    return null;
+                }
+                // Передаём пароль plain text — сервер хеширует в handleAddUser
+                User u = new User(
+                        tfUsername.getText().trim(),
+                        tfPassword.getText(),
+                        tfFullName.getText().trim(),
+                        cbRole.getValue()
+                );
+                u.setActive(cbActive.isSelected());
+                return u;
+            }
+            return null;
+        });
+
+        dialog.showAndWait().ifPresent(user -> {
+            Response r = serverConnection.sendCommand(Command.ADD_USER, user);
+            if (r != null && r.isOk()) {
+                showInfo("Пользователь «" + user.getUsername() + "» добавлен");
+                refresh();
+            } else {
+                showError(r != null ? r.getMessage() : "Ошибка соединения");
+            }
+        });
     }
 
     private void handleEdit(User user) {

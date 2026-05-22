@@ -28,7 +28,7 @@ public class ServerConnection implements Closeable {
     /** Установить соединение */
     public synchronized void connect(String host, int port) throws IOException {
         socket = new Socket(host, port);
-        socket.setSoTimeout(30_000);
+        socket.setSoTimeout(10*60*1000);
         // ObjectOutputStream сначала!
         out = new ObjectOutputStream(socket.getOutputStream());
         out.flush();

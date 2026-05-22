@@ -20,21 +20,35 @@ public final class ServerConfig {
         // Значения по умолчанию
         props.setProperty("server.port",    "9090");
         props.setProperty("server.threads", "10");
-        props.setProperty("db.host",        "localhost");
+        props.setProperty("db.host",        "127.0.0.1");
         props.setProperty("db.port",        "3306");
         props.setProperty("db.name",        "stationery_store");
         props.setProperty("db.user",        "root");
-        props.setProperty("db.password",    "123456");
-        props.setProperty("db.pool.size",   "5");
+        props.setProperty("db.password",    "Borovkova301172#");// заменить
+        props.setProperty("db.pool.size",   "10");
 
         // Попытка загрузить файл конфигурации
+        try (InputStream in = ServerConfig.class
+                .getClassLoader()
+                .getResourceAsStream("server.properties")) {
+            if (in != null) {
+                props.load(in);
+                log.info("Конфигурация загружена из classpath: server.properties");
+            } else {
+                log.warn("server.properties не найден в classpath");
+            }
+        } catch (IOException e) {
+            log.warn("Ошибка чтения server.properties из classpath: " + e.getMessage());
+        }
+
+        // 2. Дополнительно проверяем файл рядом с jar (переопределяет classpath)
         File cfg = new File("server.properties");
         if (cfg.exists()) {
             try (InputStream in = new FileInputStream(cfg)) {
                 props.load(in);
-                log.info("Конфигурация загружена из server.properties");
+                log.info("Конфигурация переопределена из файла: " + cfg.getAbsolutePath());
             } catch (IOException e) {
-                log.warn("Не удалось прочитать server.properties: " + e.getMessage());
+                log.warn("Не удалось прочитать server.properties с диска: " + e.getMessage());
             }
         }
     }

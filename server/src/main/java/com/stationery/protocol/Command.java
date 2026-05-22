@@ -5,9 +5,10 @@ package com.stationery.protocol;
  * Паттерн: Command (команда как объект).
  */
 public enum Command {
-    // Авторизация
+    // Авторизация, Регистрация
     LOGIN,
     LOGOUT,
+    REGISTER,
 
     // Товары
     GET_ALL_PRODUCTS,

@@ -1,360 +1,415 @@
-2026-05-20 03:57:55 INFO  Server:90 - БД: jdbc:mysql://localhost:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
-2026-05-20 03:57:55 INFO  Server:44 - ══════════════════════════════════════════
-2026-05-20 03:57:55 INFO  Server:45 -   Сервер запущен на порту: 9090
-2026-05-20 03:57:55 INFO  Server:46 -   Потоков в пуле: 10
-2026-05-20 03:57:55 INFO  Server:47 - ══════════════════════════════════════════
-2026-05-20 03:58:25 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:55009
-2026-05-20 03:58:27 INFO  ClientHandler:42 - ← /127.0.0.1:55009 | LOGIN
-2026-05-20 03:58:28 INFO  ClientHandler:47 - → /127.0.0.1:55009 | ERROR
-2026-05-20 03:59:28 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:55009: Read timed out
-2026-05-20 03:59:28 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:55009
-2026-05-20 04:01:17 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:65148
-2026-05-20 04:01:21 INFO  ClientHandler:42 - ← /127.0.0.1:65148 | LOGIN
-2026-05-20 04:01:21 INFO  ClientHandler:47 - → /127.0.0.1:65148 | ERROR
-2026-05-20 04:02:21 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:65148: Read timed out
-2026-05-20 04:02:21 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:65148
-2026-05-20 04:05:11 INFO  Server:90 - БД: jdbc:mysql://localhost:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
-2026-05-20 04:05:11 INFO  Server:44 - ══════════════════════════════════════════
-2026-05-20 04:05:11 INFO  Server:45 -   Сервер запущен на порту: 9090
-2026-05-20 04:05:11 INFO  Server:46 -   Потоков в пуле: 10
-2026-05-20 04:05:11 INFO  Server:47 - ══════════════════════════════════════════
-2026-05-20 04:05:30 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:60487
-2026-05-20 04:05:33 INFO  ClientHandler:42 - ← /127.0.0.1:60487 | LOGIN
-2026-05-20 04:05:34 INFO  ClientHandler:47 - → /127.0.0.1:60487 | ERROR
-2026-05-20 04:06:34 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:60487: Read timed out
-2026-05-20 04:06:34 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:60487
-2026-05-20 04:07:35 INFO  Server:90 - БД: jdbc:mysql://localhost:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
-2026-05-20 04:07:35 INFO  Server:44 - ══════════════════════════════════════════
-2026-05-20 04:07:35 INFO  Server:45 -   Сервер запущен на порту: 9090
-2026-05-20 04:07:35 INFO  Server:46 -   Потоков в пуле: 10
-2026-05-20 04:07:35 INFO  Server:47 - ══════════════════════════════════════════
-2026-05-20 04:07:48 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:57840
-2026-05-20 04:07:50 INFO  ClientHandler:42 - ← /127.0.0.1:57840 | LOGIN
-2026-05-20 04:07:51 INFO  ConnectionPool:40 - Пул соединений создан: 5 подключений
-2026-05-20 04:07:51 INFO  SessionManager:33 - Создана сессия для: admin
-2026-05-20 04:07:51 INFO  StoreService:121 - Вход: admin [ADMIN]
-2026-05-20 04:07:51 INFO  ClientHandler:47 - → /127.0.0.1:57840 | OK
-2026-05-20 04:07:53 INFO  ClientHandler:42 - ← /127.0.0.1:57840 | GET_ALL_PRODUCTS
-2026-05-20 04:07:53 INFO  ClientHandler:47 - → /127.0.0.1:57840 | OK
-2026-05-20 04:07:53 INFO  ClientHandler:42 - ← /127.0.0.1:57840 | GET_ALL_CATEGORIES
-2026-05-20 04:07:53 INFO  ClientHandler:47 - → /127.0.0.1:57840 | OK
-2026-05-20 04:08:53 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:57840: Read timed out
-2026-05-20 04:08:53 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:57840
-2026-05-20 04:15:04 INFO  Server:90 - БД: jdbc:mysql://localhost:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
-2026-05-20 04:15:04 INFO  Server:44 - ══════════════════════════════════════════
-2026-05-20 04:15:04 INFO  Server:45 -   Сервер запущен на порту: 9090
-2026-05-20 04:15:04 INFO  Server:46 -   Потоков в пуле: 10
-2026-05-20 04:15:04 INFO  Server:47 - ══════════════════════════════════════════
-2026-05-20 04:20:18 INFO  Server:90 - БД: jdbc:mysql://localhost:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
-2026-05-20 04:20:18 INFO  Server:44 - ══════════════════════════════════════════
-2026-05-20 04:20:18 INFO  Server:45 -   Сервер запущен на порту: 9090
-2026-05-20 04:20:18 INFO  Server:46 -   Потоков в пуле: 10
-2026-05-20 04:20:18 INFO  Server:47 - ══════════════════════════════════════════
-2026-05-20 04:28:58 INFO  Server:90 - БД: jdbc:mysql://localhost:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
-2026-05-20 04:28:58 INFO  Server:44 - ══════════════════════════════════════════
-2026-05-20 04:28:58 INFO  Server:45 -   Сервер запущен на порту: 9090
-2026-05-20 04:28:58 INFO  Server:46 -   Потоков в пуле: 10
-2026-05-20 04:28:58 INFO  Server:47 - ══════════════════════════════════════════
-2026-05-20 17:36:10 INFO  Server:90 - БД: jdbc:mysql://localhost:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
-2026-05-20 17:36:10 INFO  Server:44 - ══════════════════════════════════════════
-2026-05-20 17:36:10 INFO  Server:45 -   Сервер запущен на порту: 9090
-2026-05-20 17:36:10 INFO  Server:46 -   Потоков в пуле: 10
-2026-05-20 17:36:10 INFO  Server:47 - ══════════════════════════════════════════
-2026-05-20 17:36:32 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:52536
-2026-05-20 17:36:35 INFO  ClientHandler:42 - ← /127.0.0.1:52536 | LOGIN
-2026-05-20 17:36:35 INFO  ConnectionPool:40 - Пул соединений создан: 5 подключений
-2026-05-20 17:36:36 INFO  SessionManager:33 - Создана сессия для: admin
-2026-05-20 17:36:36 INFO  StoreService:121 - Вход: admin [ADMIN]
-2026-05-20 17:36:36 INFO  ClientHandler:47 - → /127.0.0.1:52536 | OK
-2026-05-20 17:36:38 INFO  ClientHandler:42 - ← /127.0.0.1:52536 | GET_ALL_PRODUCTS
-2026-05-20 17:36:38 INFO  ClientHandler:47 - → /127.0.0.1:52536 | OK
-2026-05-20 17:36:38 INFO  ClientHandler:42 - ← /127.0.0.1:52536 | GET_ALL_CATEGORIES
-2026-05-20 17:36:38 INFO  ClientHandler:47 - → /127.0.0.1:52536 | OK
-2026-05-20 17:36:57 INFO  ClientHandler:42 - ← /127.0.0.1:52536 | GET_ALL_PRODUCTS
-2026-05-20 17:36:57 INFO  ClientHandler:47 - → /127.0.0.1:52536 | OK
-2026-05-20 17:37:19 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:52536
-2026-05-20 17:40:29 INFO  Server:90 - БД: jdbc:mysql://localhost:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
-2026-05-20 17:40:29 INFO  Server:44 - ══════════════════════════════════════════
-2026-05-20 17:40:29 INFO  Server:45 -   Сервер запущен на порту: 9090
-2026-05-20 17:40:29 INFO  Server:46 -   Потоков в пуле: 10
-2026-05-20 17:40:29 INFO  Server:47 - ══════════════════════════════════════════
-2026-05-20 17:40:52 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:61081
-2026-05-20 17:40:55 INFO  ClientHandler:42 - ← /127.0.0.1:61081 | LOGIN
-2026-05-20 17:40:55 INFO  ConnectionPool:40 - Пул соединений создан: 5 подключений
-2026-05-20 17:40:56 INFO  SessionManager:33 - Создана сессия для: admin
-2026-05-20 17:40:56 INFO  StoreService:121 - Вход: admin [ADMIN]
-2026-05-20 17:40:56 INFO  ClientHandler:47 - → /127.0.0.1:61081 | OK
-2026-05-20 17:40:58 INFO  ClientHandler:42 - ← /127.0.0.1:61081 | GET_ALL_PRODUCTS
-2026-05-20 17:40:58 INFO  ClientHandler:47 - → /127.0.0.1:61081 | OK
-2026-05-20 17:40:58 INFO  ClientHandler:42 - ← /127.0.0.1:61081 | GET_ALL_CATEGORIES
-2026-05-20 17:40:58 INFO  ClientHandler:47 - → /127.0.0.1:61081 | OK
-2026-05-20 17:41:09 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:61081
-2026-05-20 18:00:46 INFO  Server:90 - БД: jdbc:mysql://localhost:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
-2026-05-20 18:00:46 INFO  Server:44 - ══════════════════════════════════════════
-2026-05-20 18:00:46 INFO  Server:45 -   Сервер запущен на порту: 9090
-2026-05-20 18:00:46 INFO  Server:46 -   Потоков в пуле: 10
-2026-05-20 18:00:46 INFO  Server:47 - ══════════════════════════════════════════
-2026-05-20 18:02:01 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:64420
-2026-05-20 18:02:04 INFO  ClientHandler:42 - ← /127.0.0.1:64420 | LOGIN
-2026-05-20 18:02:05 INFO  ConnectionPool:40 - Пул соединений создан: 5 подключений
-2026-05-20 18:02:05 INFO  SessionManager:33 - Создана сессия для: admin
-2026-05-20 18:02:05 INFO  StoreService:121 - Вход: admin [ADMIN]
-2026-05-20 18:02:05 INFO  ClientHandler:47 - → /127.0.0.1:64420 | OK
-2026-05-20 18:02:07 INFO  ClientHandler:42 - ← /127.0.0.1:64420 | GET_ALL_PRODUCTS
-2026-05-20 18:02:07 INFO  ClientHandler:47 - → /127.0.0.1:64420 | OK
-2026-05-20 18:02:07 INFO  ClientHandler:42 - ← /127.0.0.1:64420 | GET_ALL_CATEGORIES
-2026-05-20 18:02:07 INFO  ClientHandler:47 - → /127.0.0.1:64420 | OK
-2026-05-20 18:02:07 INFO  ClientHandler:42 - ← /127.0.0.1:64420 | GET_ALL_SUPPLIERS
-2026-05-20 18:02:07 INFO  ClientHandler:47 - → /127.0.0.1:64420 | OK
-2026-05-20 18:02:07 INFO  ClientHandler:42 - ← /127.0.0.1:64420 | GET_ALL_CUSTOMERS
-2026-05-20 18:02:07 INFO  ClientHandler:47 - → /127.0.0.1:64420 | OK
-2026-05-20 18:02:07 INFO  ClientHandler:42 - ← /127.0.0.1:64420 | GET_ALL_ORDERS
-2026-05-20 18:02:07 INFO  ClientHandler:47 - → /127.0.0.1:64420 | OK
-2026-05-20 18:02:07 INFO  ClientHandler:42 - ← /127.0.0.1:64420 | GET_ALL_USERS
-2026-05-20 18:02:07 INFO  ClientHandler:47 - → /127.0.0.1:64420 | OK
-2026-05-20 18:03:02 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:64420
-2026-05-20 18:04:02 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:50015
-2026-05-20 18:04:04 INFO  ClientHandler:42 - ← /127.0.0.1:50015 | LOGIN
-2026-05-20 18:04:04 INFO  SessionManager:33 - Создана сессия для: admin
-2026-05-20 18:04:04 INFO  StoreService:121 - Вход: admin [ADMIN]
-2026-05-20 18:04:04 INFO  ClientHandler:47 - → /127.0.0.1:50015 | OK
-2026-05-20 18:04:06 INFO  ClientHandler:42 - ← /127.0.0.1:50015 | GET_ALL_PRODUCTS
-2026-05-20 18:04:06 INFO  ClientHandler:47 - → /127.0.0.1:50015 | OK
-2026-05-20 18:04:06 INFO  ClientHandler:42 - ← /127.0.0.1:50015 | GET_ALL_CATEGORIES
-2026-05-20 18:04:06 INFO  ClientHandler:47 - → /127.0.0.1:50015 | OK
-2026-05-20 18:04:06 INFO  ClientHandler:42 - ← /127.0.0.1:50015 | GET_ALL_SUPPLIERS
-2026-05-20 18:04:06 INFO  ClientHandler:47 - → /127.0.0.1:50015 | OK
-2026-05-20 18:04:06 INFO  ClientHandler:42 - ← /127.0.0.1:50015 | GET_ALL_CUSTOMERS
-2026-05-20 18:04:06 INFO  ClientHandler:47 - → /127.0.0.1:50015 | OK
-2026-05-20 18:04:06 INFO  ClientHandler:42 - ← /127.0.0.1:50015 | GET_ALL_ORDERS
-2026-05-20 18:04:06 INFO  ClientHandler:47 - → /127.0.0.1:50015 | OK
-2026-05-20 18:04:06 INFO  ClientHandler:42 - ← /127.0.0.1:50015 | GET_ALL_USERS
-2026-05-20 18:04:06 INFO  ClientHandler:47 - → /127.0.0.1:50015 | OK
-2026-05-20 18:04:28 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:50015
-2026-05-20 18:04:41 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:59643
-2026-05-20 18:04:44 INFO  ClientHandler:42 - ← /127.0.0.1:59643 | LOGIN
-2026-05-20 18:04:44 INFO  ClientHandler:47 - → /127.0.0.1:59643 | UNAUTHORIZED
-2026-05-20 18:05:16 INFO  ClientHandler:42 - ← /127.0.0.1:59643 | LOGIN
-2026-05-20 18:05:16 INFO  SessionManager:33 - Создана сессия для: guest
-2026-05-20 18:05:16 INFO  StoreService:121 - Вход: guest [GUEST]
-2026-05-20 18:05:16 INFO  ClientHandler:47 - → /127.0.0.1:59643 | OK
-2026-05-20 18:05:18 INFO  ClientHandler:42 - ← /127.0.0.1:59643 | GET_ALL_PRODUCTS
-2026-05-20 18:05:18 INFO  ClientHandler:47 - → /127.0.0.1:59643 | OK
-2026-05-20 18:05:18 INFO  ClientHandler:42 - ← /127.0.0.1:59643 | GET_ALL_CATEGORIES
-2026-05-20 18:05:18 INFO  ClientHandler:47 - → /127.0.0.1:59643 | OK
-2026-05-20 18:05:18 INFO  ClientHandler:42 - ← /127.0.0.1:59643 | GET_ALL_SUPPLIERS
-2026-05-20 18:05:18 INFO  ClientHandler:47 - → /127.0.0.1:59643 | OK
-2026-05-20 18:05:18 INFO  ClientHandler:42 - ← /127.0.0.1:59643 | GET_ALL_CUSTOMERS
-2026-05-20 18:05:18 INFO  ClientHandler:47 - → /127.0.0.1:59643 | OK
-2026-05-20 18:05:18 INFO  ClientHandler:42 - ← /127.0.0.1:59643 | GET_ALL_ORDERS
-2026-05-20 18:05:18 INFO  ClientHandler:47 - → /127.0.0.1:59643 | OK
-2026-05-20 18:05:18 INFO  ClientHandler:42 - ← /127.0.0.1:59643 | GET_ALL_USERS
-2026-05-20 18:05:18 INFO  StoreService:96 - Ошибка: Недостаточно прав. Требуется: ADMIN
-2026-05-20 18:05:18 INFO  ClientHandler:47 - → /127.0.0.1:59643 | ERROR
-2026-05-20 18:05:39 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:59643
-2026-05-20 18:13:02 INFO  Server:90 - БД: jdbc:mysql://localhost:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
-2026-05-20 18:13:02 INFO  Server:44 - ══════════════════════════════════════════
-2026-05-20 18:13:02 INFO  Server:45 -   Сервер запущен на порту: 9090
-2026-05-20 18:13:02 INFO  Server:46 -   Потоков в пуле: 10
-2026-05-20 18:13:02 INFO  Server:47 - ══════════════════════════════════════════
-2026-05-20 18:14:12 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:64994
-2026-05-20 18:14:15 INFO  ClientHandler:42 - ← /127.0.0.1:64994 | LOGIN
-2026-05-20 18:14:16 INFO  ConnectionPool:40 - Пул соединений создан: 5 подключений
-2026-05-20 18:14:16 INFO  SessionManager:33 - Создана сессия для: guest
-2026-05-20 18:14:16 INFO  StoreService:121 - Вход: guest [GUEST]
-2026-05-20 18:14:16 INFO  ClientHandler:47 - → /127.0.0.1:64994 | OK
-2026-05-20 18:14:18 INFO  ClientHandler:42 - ← /127.0.0.1:64994 | GET_ALL_PRODUCTS
-2026-05-20 18:14:18 INFO  ClientHandler:47 - → /127.0.0.1:64994 | OK
-2026-05-20 18:14:18 INFO  ClientHandler:42 - ← /127.0.0.1:64994 | GET_ALL_CATEGORIES
-2026-05-20 18:14:18 INFO  ClientHandler:47 - → /127.0.0.1:64994 | OK
-2026-05-20 18:14:18 INFO  ClientHandler:42 - ← /127.0.0.1:64994 | GET_ALL_SUPPLIERS
-2026-05-20 18:14:18 INFO  ClientHandler:47 - → /127.0.0.1:64994 | OK
-2026-05-20 18:14:18 INFO  ClientHandler:42 - ← /127.0.0.1:64994 | GET_ALL_CUSTOMERS
-2026-05-20 18:14:18 INFO  ClientHandler:47 - → /127.0.0.1:64994 | OK
-2026-05-20 18:14:18 INFO  ClientHandler:42 - ← /127.0.0.1:64994 | GET_ALL_ORDERS
-2026-05-20 18:14:18 INFO  ClientHandler:47 - → /127.0.0.1:64994 | OK
-2026-05-20 18:14:18 INFO  ClientHandler:42 - ← /127.0.0.1:64994 | GET_ALL_USERS
-2026-05-20 18:14:18 INFO  StoreService:96 - Ошибка: Недостаточно прав. Требуется: ADMIN
-2026-05-20 18:14:18 INFO  ClientHandler:47 - → /127.0.0.1:64994 | ERROR
-2026-05-20 18:14:43 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:64994
-2026-05-20 18:14:54 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:57489
-2026-05-20 18:14:59 INFO  ClientHandler:42 - ← /127.0.0.1:57489 | LOGIN
-2026-05-20 18:14:59 INFO  SessionManager:33 - Создана сессия для: admin
-2026-05-20 18:14:59 INFO  StoreService:121 - Вход: admin [ADMIN]
-2026-05-20 18:14:59 INFO  ClientHandler:47 - → /127.0.0.1:57489 | OK
-2026-05-20 18:15:01 INFO  ClientHandler:42 - ← /127.0.0.1:57489 | GET_ALL_PRODUCTS
-2026-05-20 18:15:01 INFO  ClientHandler:47 - → /127.0.0.1:57489 | OK
-2026-05-20 18:15:01 INFO  ClientHandler:42 - ← /127.0.0.1:57489 | GET_ALL_CATEGORIES
-2026-05-20 18:15:01 INFO  ClientHandler:47 - → /127.0.0.1:57489 | OK
-2026-05-20 18:15:01 INFO  ClientHandler:42 - ← /127.0.0.1:57489 | GET_ALL_SUPPLIERS
-2026-05-20 18:15:01 INFO  ClientHandler:47 - → /127.0.0.1:57489 | OK
-2026-05-20 18:15:01 INFO  ClientHandler:42 - ← /127.0.0.1:57489 | GET_ALL_CUSTOMERS
-2026-05-20 18:15:01 INFO  ClientHandler:47 - → /127.0.0.1:57489 | OK
-2026-05-20 18:15:01 INFO  ClientHandler:42 - ← /127.0.0.1:57489 | GET_ALL_ORDERS
-2026-05-20 18:15:01 INFO  ClientHandler:47 - → /127.0.0.1:57489 | OK
-2026-05-20 18:15:01 INFO  ClientHandler:42 - ← /127.0.0.1:57489 | GET_ALL_USERS
-2026-05-20 18:15:01 INFO  ClientHandler:47 - → /127.0.0.1:57489 | OK
-2026-05-20 18:16:01 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:57489: Read timed out
-2026-05-20 18:16:01 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:57489
-2026-05-20 18:18:35 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:62602
-2026-05-20 18:18:37 INFO  ClientHandler:42 - ← /127.0.0.1:62602 | LOGIN
-2026-05-20 18:18:37 INFO  SessionManager:33 - Создана сессия для: guest
-2026-05-20 18:18:37 INFO  StoreService:121 - Вход: guest [GUEST]
-2026-05-20 18:18:37 INFO  ClientHandler:47 - → /127.0.0.1:62602 | OK
-2026-05-20 18:18:39 INFO  ClientHandler:42 - ← /127.0.0.1:62602 | GET_ALL_PRODUCTS
-2026-05-20 18:18:39 INFO  ClientHandler:47 - → /127.0.0.1:62602 | OK
-2026-05-20 18:18:39 INFO  ClientHandler:42 - ← /127.0.0.1:62602 | GET_ALL_CATEGORIES
-2026-05-20 18:18:39 INFO  ClientHandler:47 - → /127.0.0.1:62602 | OK
-2026-05-20 18:18:39 INFO  ClientHandler:42 - ← /127.0.0.1:62602 | GET_ALL_SUPPLIERS
-2026-05-20 18:18:39 INFO  ClientHandler:47 - → /127.0.0.1:62602 | OK
-2026-05-20 18:18:39 INFO  ClientHandler:42 - ← /127.0.0.1:62602 | GET_ALL_CUSTOMERS
-2026-05-20 18:18:39 INFO  ClientHandler:47 - → /127.0.0.1:62602 | OK
-2026-05-20 18:18:39 INFO  ClientHandler:42 - ← /127.0.0.1:62602 | GET_ALL_ORDERS
-2026-05-20 18:18:39 INFO  ClientHandler:47 - → /127.0.0.1:62602 | OK
-2026-05-20 18:18:39 INFO  ClientHandler:42 - ← /127.0.0.1:62602 | GET_ALL_USERS
-2026-05-20 18:18:39 INFO  StoreService:96 - Ошибка: Недостаточно прав. Требуется: ADMIN
-2026-05-20 18:18:39 INFO  ClientHandler:47 - → /127.0.0.1:62602 | ERROR
-2026-05-20 18:18:50 INFO  ClientHandler:42 - ← /127.0.0.1:62602 | GET_ALL_PRODUCTS
-2026-05-20 18:18:50 INFO  ClientHandler:47 - → /127.0.0.1:62602 | OK
-2026-05-20 18:18:51 INFO  ClientHandler:42 - ← /127.0.0.1:62602 | GET_ALL_PRODUCTS
-2026-05-20 18:18:51 INFO  ClientHandler:47 - → /127.0.0.1:62602 | OK
-2026-05-20 18:18:56 INFO  ClientHandler:42 - ← /127.0.0.1:62602 | SEARCH_PRODUCTS
-2026-05-20 18:18:56 INFO  ClientHandler:47 - → /127.0.0.1:62602 | OK
-2026-05-20 18:18:58 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:62602
-2026-05-20 18:26:27 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:59063
-2026-05-20 18:26:30 INFO  ClientHandler:42 - ← /127.0.0.1:59063 | LOGIN
-2026-05-20 18:26:30 INFO  SessionManager:33 - Создана сессия для: guest
-2026-05-20 18:26:30 INFO  StoreService:121 - Вход: guest [GUEST]
-2026-05-20 18:26:30 INFO  ClientHandler:47 - → /127.0.0.1:59063 | OK
-2026-05-20 18:26:32 INFO  ClientHandler:42 - ← /127.0.0.1:59063 | GET_ALL_PRODUCTS
-2026-05-20 18:26:32 INFO  ClientHandler:47 - → /127.0.0.1:59063 | OK
-2026-05-20 18:26:32 INFO  ClientHandler:42 - ← /127.0.0.1:59063 | GET_ALL_CATEGORIES
-2026-05-20 18:26:32 INFO  ClientHandler:47 - → /127.0.0.1:59063 | OK
-2026-05-20 18:26:32 INFO  ClientHandler:42 - ← /127.0.0.1:59063 | GET_ALL_SUPPLIERS
-2026-05-20 18:26:32 INFO  ClientHandler:47 - → /127.0.0.1:59063 | OK
-2026-05-20 18:26:32 INFO  ClientHandler:42 - ← /127.0.0.1:59063 | GET_ALL_CUSTOMERS
-2026-05-20 18:26:32 INFO  ClientHandler:47 - → /127.0.0.1:59063 | OK
-2026-05-20 18:26:32 INFO  ClientHandler:42 - ← /127.0.0.1:59063 | GET_ALL_ORDERS
-2026-05-20 18:26:32 INFO  ClientHandler:47 - → /127.0.0.1:59063 | OK
-2026-05-20 18:26:32 INFO  ClientHandler:42 - ← /127.0.0.1:59063 | GET_ALL_USERS
-2026-05-20 18:26:32 INFO  StoreService:96 - Ошибка: Недостаточно прав. Требуется: ADMIN
-2026-05-20 18:26:32 INFO  ClientHandler:47 - → /127.0.0.1:59063 | ERROR
-2026-05-20 18:27:32 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:59063: Read timed out
-2026-05-20 18:27:32 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:59063
-2026-05-20 18:29:41 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:63982
-2026-05-20 18:29:44 INFO  ClientHandler:42 - ← /127.0.0.1:63982 | LOGIN
-2026-05-20 18:29:44 INFO  SessionManager:33 - Создана сессия для: guest
-2026-05-20 18:29:44 INFO  StoreService:121 - Вход: guest [GUEST]
-2026-05-20 18:29:44 INFO  ClientHandler:47 - → /127.0.0.1:63982 | OK
-2026-05-20 18:29:45 INFO  ClientHandler:42 - ← /127.0.0.1:63982 | GET_ALL_PRODUCTS
-2026-05-20 18:29:45 INFO  ClientHandler:47 - → /127.0.0.1:63982 | OK
-2026-05-20 18:29:45 INFO  ClientHandler:42 - ← /127.0.0.1:63982 | GET_ALL_CATEGORIES
-2026-05-20 18:29:45 INFO  ClientHandler:47 - → /127.0.0.1:63982 | OK
-2026-05-20 18:29:45 INFO  ClientHandler:42 - ← /127.0.0.1:63982 | GET_ALL_SUPPLIERS
-2026-05-20 18:29:45 INFO  ClientHandler:47 - → /127.0.0.1:63982 | OK
-2026-05-20 18:29:45 INFO  ClientHandler:42 - ← /127.0.0.1:63982 | GET_ALL_CUSTOMERS
-2026-05-20 18:29:45 INFO  ClientHandler:47 - → /127.0.0.1:63982 | OK
-2026-05-20 18:29:45 INFO  ClientHandler:42 - ← /127.0.0.1:63982 | GET_ALL_ORDERS
-2026-05-20 18:29:45 INFO  ClientHandler:47 - → /127.0.0.1:63982 | OK
-2026-05-20 18:29:45 INFO  ClientHandler:42 - ← /127.0.0.1:63982 | GET_ALL_USERS
-2026-05-20 18:29:45 INFO  StoreService:96 - Ошибка: Недостаточно прав. Требуется: ADMIN
-2026-05-20 18:29:45 INFO  ClientHandler:47 - → /127.0.0.1:63982 | ERROR
-2026-05-20 18:30:45 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:63982: Read timed out
-2026-05-20 18:30:45 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:63982
-2026-05-20 18:32:14 INFO  Server:90 - БД: jdbc:mysql://localhost:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
-2026-05-20 18:32:14 INFO  Server:44 - ══════════════════════════════════════════
-2026-05-20 18:32:14 INFO  Server:45 -   Сервер запущен на порту: 9090
-2026-05-20 18:32:14 INFO  Server:46 -   Потоков в пуле: 10
-2026-05-20 18:32:14 INFO  Server:47 - ══════════════════════════════════════════
-2026-05-20 18:40:19 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:65394
-2026-05-20 18:40:36 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:65394
-2026-05-20 18:42:16 INFO  Server:90 - БД: jdbc:mysql://localhost:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
-2026-05-20 18:42:16 INFO  Server:44 - ══════════════════════════════════════════
-2026-05-20 18:42:16 INFO  Server:45 -   Сервер запущен на порту: 9090
-2026-05-20 18:42:16 INFO  Server:46 -   Потоков в пуле: 10
-2026-05-20 18:42:16 INFO  Server:47 - ══════════════════════════════════════════
-2026-05-20 18:47:25 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:54583
-2026-05-20 18:47:28 INFO  ClientHandler:42 - ← /127.0.0.1:54583 | LOGIN
-2026-05-20 18:47:28 INFO  ConnectionPool:40 - Пул соединений создан: 5 подключений
-2026-05-20 18:47:28 INFO  SessionManager:33 - Создана сессия для: guest
-2026-05-20 18:47:28 INFO  StoreService:121 - Вход: guest [GUEST]
-2026-05-20 18:47:28 INFO  ClientHandler:47 - → /127.0.0.1:54583 | OK
-2026-05-20 18:47:34 INFO  ClientHandler:42 - ← /127.0.0.1:54583 | LOGIN
-2026-05-20 18:47:34 INFO  SessionManager:33 - Создана сессия для: guest
-2026-05-20 18:47:34 INFO  StoreService:121 - Вход: guest [GUEST]
-2026-05-20 18:47:34 INFO  ClientHandler:47 - → /127.0.0.1:54583 | OK
-2026-05-20 18:48:34 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:54583: Read timed out
-2026-05-20 18:48:34 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:54583
-2026-05-20 18:48:59 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:56102
-2026-05-20 18:49:05 INFO  ClientHandler:42 - ← /127.0.0.1:56102 | LOGIN
-2026-05-20 18:49:05 INFO  SessionManager:33 - Создана сессия для: guest
-2026-05-20 18:49:05 INFO  StoreService:121 - Вход: guest [GUEST]
-2026-05-20 18:49:05 INFO  ClientHandler:47 - → /127.0.0.1:56102 | OK
-2026-05-20 18:49:07 INFO  ClientHandler:42 - ← /127.0.0.1:56102 | GET_ALL_PRODUCTS
-2026-05-20 18:49:07 INFO  ClientHandler:47 - → /127.0.0.1:56102 | OK
-2026-05-20 18:49:07 INFO  ClientHandler:42 - ← /127.0.0.1:56102 | GET_ALL_CATEGORIES
-2026-05-20 18:49:07 INFO  ClientHandler:47 - → /127.0.0.1:56102 | OK
-2026-05-20 18:49:07 INFO  ClientHandler:42 - ← /127.0.0.1:56102 | GET_ALL_SUPPLIERS
-2026-05-20 18:49:07 INFO  ClientHandler:47 - → /127.0.0.1:56102 | OK
-2026-05-20 18:49:07 INFO  ClientHandler:42 - ← /127.0.0.1:56102 | GET_ALL_CUSTOMERS
-2026-05-20 18:49:07 INFO  ClientHandler:47 - → /127.0.0.1:56102 | OK
-2026-05-20 18:49:07 INFO  ClientHandler:42 - ← /127.0.0.1:56102 | GET_ALL_ORDERS
-2026-05-20 18:49:07 INFO  ClientHandler:47 - → /127.0.0.1:56102 | OK
-2026-05-20 18:49:07 INFO  ClientHandler:42 - ← /127.0.0.1:56102 | GET_ALL_USERS
-2026-05-20 18:49:07 INFO  StoreService:96 - Ошибка: Недостаточно прав. Требуется: ADMIN
-2026-05-20 18:49:07 INFO  ClientHandler:47 - → /127.0.0.1:56102 | ERROR
-2026-05-20 18:50:07 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:56102: Read timed out
-2026-05-20 18:50:07 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:56102
-2026-05-20 19:08:42 INFO  Server:90 - БД: jdbc:mysql://localhost:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
-2026-05-20 19:08:42 INFO  Server:44 - ══════════════════════════════════════════
-2026-05-20 19:08:42 INFO  Server:45 -   Сервер запущен на порту: 9090
-2026-05-20 19:08:42 INFO  Server:46 -   Потоков в пуле: 10
-2026-05-20 19:08:42 INFO  Server:47 - ══════════════════════════════════════════
-2026-05-20 19:09:01 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:60810
-2026-05-20 19:09:04 INFO  ClientHandler:42 - ← /127.0.0.1:60810 | LOGIN
-2026-05-20 19:09:04 INFO  ConnectionPool:40 - Пул соединений создан: 5 подключений
-2026-05-20 19:09:04 INFO  SessionManager:33 - Создана сессия для: guest
-2026-05-20 19:09:04 INFO  StoreService:121 - Вход: guest [GUEST]
-2026-05-20 19:09:04 INFO  ClientHandler:47 - → /127.0.0.1:60810 | OK
-2026-05-20 19:09:06 INFO  ClientHandler:42 - ← /127.0.0.1:60810 | GET_ALL_PRODUCTS
-2026-05-20 19:09:06 INFO  ClientHandler:47 - → /127.0.0.1:60810 | OK
-2026-05-20 19:09:06 INFO  ClientHandler:42 - ← /127.0.0.1:60810 | GET_ALL_CATEGORIES
-2026-05-20 19:09:06 INFO  ClientHandler:47 - → /127.0.0.1:60810 | OK
-2026-05-20 19:09:06 INFO  ClientHandler:42 - ← /127.0.0.1:60810 | GET_ALL_SUPPLIERS
-2026-05-20 19:09:06 INFO  ClientHandler:47 - → /127.0.0.1:60810 | OK
-2026-05-20 19:09:07 INFO  ClientHandler:42 - ← /127.0.0.1:60810 | GET_ALL_CUSTOMERS
-2026-05-20 19:09:07 INFO  ClientHandler:47 - → /127.0.0.1:60810 | OK
-2026-05-20 19:09:07 INFO  ClientHandler:42 - ← /127.0.0.1:60810 | GET_ALL_ORDERS
-2026-05-20 19:09:07 INFO  ClientHandler:47 - → /127.0.0.1:60810 | OK
-2026-05-20 19:09:07 INFO  ClientHandler:42 - ← /127.0.0.1:60810 | GET_ALL_USERS
-2026-05-20 19:09:07 INFO  StoreService:96 - Ошибка: Недостаточно прав. Требуется: ADMIN
-2026-05-20 19:09:07 INFO  ClientHandler:47 - → /127.0.0.1:60810 | ERROR
-2026-05-20 19:09:55 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:60810
-2026-05-20 19:10:30 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:49253
-2026-05-20 19:10:39 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:49253
-2026-05-20 19:10:46 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:49281
-2026-05-20 19:10:55 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:49281
-2026-05-20 19:11:01 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:49292
-2026-05-20 19:11:25 INFO  ClientHandler:42 - ← /127.0.0.1:49292 | ADD_USER
-2026-05-20 19:11:25 INFO  ClientHandler:47 - → /127.0.0.1:49292 | UNAUTHORIZED
-2026-05-20 19:12:25 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:49292: Read timed out
-2026-05-20 19:12:25 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:49292
-2026-05-20 19:14:41 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:55648
-2026-05-20 19:15:41 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:55648: Read timed out
-2026-05-20 19:15:41 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:55648
-2026-05-20 19:18:02 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:55783
-2026-05-20 19:18:05 INFO  ClientHandler:42 - ← /127.0.0.1:55783 | LOGIN
-2026-05-20 19:18:05 INFO  SessionManager:33 - Создана сессия для: guest
-2026-05-20 19:18:05 INFO  StoreService:121 - Вход: guest [GUEST]
-2026-05-20 19:18:05 INFO  ClientHandler:47 - → /127.0.0.1:55783 | OK
-2026-05-20 19:18:07 INFO  ClientHandler:42 - ← /127.0.0.1:55783 | GET_ALL_PRODUCTS
-2026-05-20 19:18:07 INFO  ClientHandler:47 - → /127.0.0.1:55783 | OK
-2026-05-20 19:18:07 INFO  ClientHandler:42 - ← /127.0.0.1:55783 | GET_ALL_CATEGORIES
-2026-05-20 19:18:07 INFO  ClientHandler:47 - → /127.0.0.1:55783 | OK
-2026-05-20 19:18:07 INFO  ClientHandler:42 - ← /127.0.0.1:55783 | GET_ALL_SUPPLIERS
-2026-05-20 19:18:07 INFO  ClientHandler:47 - → /127.0.0.1:55783 | OK
-2026-05-20 19:18:07 INFO  ClientHandler:42 - ← /127.0.0.1:55783 | GET_ALL_CUSTOMERS
-2026-05-20 19:18:07 INFO  ClientHandler:47 - → /127.0.0.1:55783 | OK
-2026-05-20 19:18:07 INFO  ClientHandler:42 - ← /127.0.0.1:55783 | GET_ALL_ORDERS
-2026-05-20 19:18:07 INFO  ClientHandler:47 - → /127.0.0.1:55783 | OK
-2026-05-20 19:18:14 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:55783
+2026-05-22 00:28:43 INFO  ServerConfig:36 - Конфигурация загружена из classpath: server.properties
+2026-05-22 00:28:44 INFO  Server:90 - БД: jdbc:mysql://127.0.0.1:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
+2026-05-22 00:28:44 INFO  Server:44 - ══════════════════════════════════════════
+2026-05-22 00:28:44 INFO  Server:45 -   Сервер запущен на порту: 9090
+2026-05-22 00:28:44 INFO  Server:46 -   Потоков в пуле: 10
+2026-05-22 00:28:44 INFO  Server:47 - ══════════════════════════════════════════
+2026-05-22 00:28:52 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:56247
+2026-05-22 00:28:54 INFO  ClientHandler:42 - ← /127.0.0.1:56247 | LOGIN
+2026-05-22 00:28:55 INFO  ConnectionPool:40 - Пул соединений создан: 10 подключений
+2026-05-22 00:28:55 INFO  SessionManager:33 - Создана сессия для: guest
+2026-05-22 00:28:55 INFO  StoreService:144 - Вход: guest [GUEST]
+2026-05-22 00:28:55 INFO  ClientHandler:47 - → /127.0.0.1:56247 | OK
+2026-05-22 00:28:56 INFO  ClientHandler:42 - ← /127.0.0.1:56247 | GET_ALL_PRODUCTS
+2026-05-22 00:28:56 INFO  ClientHandler:47 - → /127.0.0.1:56247 | OK
+2026-05-22 00:28:56 INFO  ClientHandler:42 - ← /127.0.0.1:56247 | GET_ALL_CATEGORIES
+2026-05-22 00:28:56 INFO  ClientHandler:47 - → /127.0.0.1:56247 | OK
+2026-05-22 00:28:56 INFO  ClientHandler:42 - ← /127.0.0.1:56247 | GET_ALL_SUPPLIERS
+2026-05-22 00:28:56 WARN  StoreService:96 - Отказ в доступе: Недостаточно прав. Требуется роль: EMPLOYEE или ADMIN
+2026-05-22 00:28:56 INFO  ClientHandler:47 - → /127.0.0.1:56247 | FORBIDDEN
+2026-05-22 00:28:59 INFO  ClientHandler:42 - ← /127.0.0.1:56247 | GET_ALL_CUSTOMERS
+2026-05-22 00:28:59 WARN  StoreService:96 - Отказ в доступе: Недостаточно прав. Требуется роль: EMPLOYEE или ADMIN
+2026-05-22 00:28:59 INFO  ClientHandler:47 - → /127.0.0.1:56247 | FORBIDDEN
+2026-05-22 00:28:59 INFO  ClientHandler:42 - ← /127.0.0.1:56247 | GET_ALL_ORDERS
+2026-05-22 00:28:59 WARN  StoreService:96 - Отказ в доступе: Недостаточно прав. Требуется роль: EMPLOYEE или ADMIN
+2026-05-22 00:28:59 INFO  ClientHandler:47 - → /127.0.0.1:56247 | FORBIDDEN
+2026-05-22 00:29:59 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:56247: Read timed out
+2026-05-22 00:29:59 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:56247
+2026-05-22 01:13:30 INFO  ServerConfig:36 - Конфигурация загружена из classpath: server.properties
+2026-05-22 01:13:30 INFO  Server:90 - БД: jdbc:mysql://127.0.0.1:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
+2026-05-22 01:13:31 INFO  Server:44 - ══════════════════════════════════════════
+2026-05-22 01:13:31 INFO  Server:45 -   Сервер запущен на порту: 9090
+2026-05-22 01:13:31 INFO  Server:46 -   Потоков в пуле: 10
+2026-05-22 01:13:31 INFO  Server:47 - ══════════════════════════════════════════
+2026-05-22 01:13:38 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:57058
+2026-05-22 01:13:39 INFO  ClientHandler:42 - ← /127.0.0.1:57058 | LOGIN
+2026-05-22 01:13:40 INFO  ConnectionPool:40 - Пул соединений создан: 10 подключений
+2026-05-22 01:13:40 INFO  SessionManager:33 - Создана сессия для: guest
+2026-05-22 01:13:40 INFO  StoreService:144 - Вход: guest [GUEST]
+2026-05-22 01:13:40 INFO  ClientHandler:47 - → /127.0.0.1:57058 | OK
+2026-05-22 01:13:41 INFO  ClientHandler:42 - ← /127.0.0.1:57058 | GET_ALL_PRODUCTS
+2026-05-22 01:13:41 INFO  ClientHandler:47 - → /127.0.0.1:57058 | OK
+2026-05-22 01:13:41 INFO  ClientHandler:42 - ← /127.0.0.1:57058 | GET_ALL_CATEGORIES
+2026-05-22 01:13:41 INFO  ClientHandler:47 - → /127.0.0.1:57058 | OK
+2026-05-22 01:13:41 INFO  ClientHandler:42 - ← /127.0.0.1:57058 | GET_ALL_SUPPLIERS
+2026-05-22 01:13:41 WARN  StoreService:96 - Отказ в доступе: Недостаточно прав. Требуется роль: EMPLOYEE или ADMIN
+2026-05-22 01:13:41 INFO  ClientHandler:47 - → /127.0.0.1:57058 | FORBIDDEN
+2026-05-22 01:13:42 INFO  ClientHandler:42 - ← /127.0.0.1:57058 | GET_ALL_CUSTOMERS
+2026-05-22 01:13:42 WARN  StoreService:96 - Отказ в доступе: Недостаточно прав. Требуется роль: EMPLOYEE или ADMIN
+2026-05-22 01:13:42 INFO  ClientHandler:47 - → /127.0.0.1:57058 | FORBIDDEN
+2026-05-22 01:13:43 INFO  ClientHandler:42 - ← /127.0.0.1:57058 | GET_ALL_ORDERS
+2026-05-22 01:13:43 WARN  StoreService:96 - Отказ в доступе: Недостаточно прав. Требуется роль: EMPLOYEE или ADMIN
+2026-05-22 01:13:43 INFO  ClientHandler:47 - → /127.0.0.1:57058 | FORBIDDEN
+2026-05-22 01:14:21 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:57058
+2026-05-22 01:14:38 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:57088
+2026-05-22 01:14:42 INFO  ClientHandler:42 - ← /127.0.0.1:57088 | LOGIN
+2026-05-22 01:14:42 INFO  SessionManager:33 - Создана сессия для: admin
+2026-05-22 01:14:42 INFO  StoreService:144 - Вход: admin [ADMIN]
+2026-05-22 01:14:42 INFO  ClientHandler:47 - → /127.0.0.1:57088 | OK
+2026-05-22 01:15:42 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:57088: Read timed out
+2026-05-22 01:15:42 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:57088
+2026-05-22 01:17:20 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:57146
+2026-05-22 01:17:33 INFO  ClientHandler:42 - ← /127.0.0.1:57146 | LOGIN
+2026-05-22 01:17:33 INFO  SessionManager:33 - Создана сессия для: admin
+2026-05-22 01:17:33 INFO  StoreService:144 - Вход: admin [ADMIN]
+2026-05-22 01:17:33 INFO  ClientHandler:47 - → /127.0.0.1:57146 | OK
+2026-05-22 01:17:34 INFO  ClientHandler:42 - ← /127.0.0.1:57146 | GET_ALL_PRODUCTS
+2026-05-22 01:17:34 INFO  ClientHandler:47 - → /127.0.0.1:57146 | OK
+2026-05-22 01:17:34 INFO  ClientHandler:42 - ← /127.0.0.1:57146 | GET_ALL_CATEGORIES
+2026-05-22 01:17:34 INFO  ClientHandler:47 - → /127.0.0.1:57146 | OK
+2026-05-22 01:17:34 INFO  ClientHandler:42 - ← /127.0.0.1:57146 | GET_ALL_SUPPLIERS
+2026-05-22 01:17:34 INFO  ClientHandler:47 - → /127.0.0.1:57146 | OK
+2026-05-22 01:17:34 INFO  ClientHandler:42 - ← /127.0.0.1:57146 | GET_ALL_CUSTOMERS
+2026-05-22 01:17:34 INFO  ClientHandler:47 - → /127.0.0.1:57146 | OK
+2026-05-22 01:17:34 INFO  ClientHandler:42 - ← /127.0.0.1:57146 | GET_ALL_ORDERS
+2026-05-22 01:17:34 INFO  ClientHandler:47 - → /127.0.0.1:57146 | OK
+2026-05-22 01:17:34 INFO  ClientHandler:42 - ← /127.0.0.1:57146 | GET_ALL_USERS
+2026-05-22 01:17:34 INFO  ClientHandler:47 - → /127.0.0.1:57146 | OK
+2026-05-22 01:17:42 INFO  ClientHandler:42 - ← /127.0.0.1:57146 | GET_ORDER_ITEMS
+2026-05-22 01:17:42 INFO  ClientHandler:47 - → /127.0.0.1:57146 | OK
+2026-05-22 01:17:46 INFO  ClientHandler:42 - ← /127.0.0.1:57146 | GET_SALES_REPORT
+2026-05-22 01:17:46 INFO  ClientHandler:47 - → /127.0.0.1:57146 | OK
+2026-05-22 01:17:47 INFO  ClientHandler:42 - ← /127.0.0.1:57146 | GET_SALES_REPORT
+2026-05-22 01:17:47 INFO  ClientHandler:47 - → /127.0.0.1:57146 | OK
+2026-05-22 01:17:47 INFO  ClientHandler:42 - ← /127.0.0.1:57146 | GET_SALES_REPORT
+2026-05-22 01:17:47 INFO  ClientHandler:47 - → /127.0.0.1:57146 | OK
+2026-05-22 01:17:47 INFO  ClientHandler:42 - ← /127.0.0.1:57146 | GET_SALES_REPORT
+2026-05-22 01:17:47 INFO  ClientHandler:47 - → /127.0.0.1:57146 | OK
+2026-05-22 01:18:47 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:57146: Read timed out
+2026-05-22 01:18:47 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:57146
+2026-05-22 01:59:15 INFO  ServerConfig:36 - Конфигурация загружена из classpath: server.properties
+2026-05-22 01:59:15 INFO  Server:90 - БД: jdbc:mysql://127.0.0.1:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
+2026-05-22 01:59:15 INFO  Server:44 - ══════════════════════════════════════════
+2026-05-22 01:59:15 INFO  Server:45 -   Сервер запущен на порту: 9090
+2026-05-22 01:59:15 INFO  Server:46 -   Потоков в пуле: 10
+2026-05-22 01:59:15 INFO  Server:47 - ══════════════════════════════════════════
+2026-05-22 01:59:23 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:52801
+2026-05-22 01:59:52 INFO  ClientHandler:42 - ← /127.0.0.1:52801 | REGISTER
+2026-05-22 01:59:52 INFO  ConnectionPool:40 - Пул соединений создан: 10 подключений
+2026-05-22 01:59:52 INFO  StoreService:180 - Новый пользователь зарегистрирован: лох
+2026-05-22 01:59:52 INFO  ClientHandler:47 - → /127.0.0.1:52801 | OK
+2026-05-22 02:00:02 INFO  ClientHandler:42 - ← /127.0.0.1:52801 | LOGIN
+2026-05-22 02:00:02 INFO  SessionManager:33 - Создана сессия для: лох
+2026-05-22 02:00:02 INFO  StoreService:147 - Вход: лох [EMPLOYEE]
+2026-05-22 02:00:02 INFO  ClientHandler:47 - → /127.0.0.1:52801 | OK
+2026-05-22 02:00:03 INFO  ClientHandler:42 - ← /127.0.0.1:52801 | GET_ALL_PRODUCTS
+2026-05-22 02:00:03 INFO  ClientHandler:47 - → /127.0.0.1:52801 | OK
+2026-05-22 02:00:03 INFO  ClientHandler:42 - ← /127.0.0.1:52801 | GET_ALL_CATEGORIES
+2026-05-22 02:00:03 INFO  ClientHandler:47 - → /127.0.0.1:52801 | OK
+2026-05-22 02:00:03 INFO  ClientHandler:42 - ← /127.0.0.1:52801 | GET_ALL_SUPPLIERS
+2026-05-22 02:00:03 INFO  ClientHandler:47 - → /127.0.0.1:52801 | OK
+2026-05-22 02:00:03 INFO  ClientHandler:42 - ← /127.0.0.1:52801 | GET_ALL_CUSTOMERS
+2026-05-22 02:00:03 INFO  ClientHandler:47 - → /127.0.0.1:52801 | OK
+2026-05-22 02:00:03 INFO  ClientHandler:42 - ← /127.0.0.1:52801 | GET_ALL_ORDERS
+2026-05-22 02:00:03 INFO  ClientHandler:47 - → /127.0.0.1:52801 | OK
+2026-05-22 02:00:09 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:52801
+2026-05-22 02:00:10 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:52822
+2026-05-22 02:00:21 INFO  ClientHandler:42 - ← /127.0.0.1:52822 | LOGIN
+2026-05-22 02:00:21 INFO  SessionManager:33 - Создана сессия для: admin
+2026-05-22 02:00:21 INFO  StoreService:147 - Вход: admin [ADMIN]
+2026-05-22 02:00:21 INFO  ClientHandler:47 - → /127.0.0.1:52822 | OK
+2026-05-22 02:00:22 INFO  ClientHandler:42 - ← /127.0.0.1:52822 | GET_ALL_PRODUCTS
+2026-05-22 02:00:22 INFO  ClientHandler:47 - → /127.0.0.1:52822 | OK
+2026-05-22 02:00:22 INFO  ClientHandler:42 - ← /127.0.0.1:52822 | GET_ALL_CATEGORIES
+2026-05-22 02:00:22 INFO  ClientHandler:47 - → /127.0.0.1:52822 | OK
+2026-05-22 02:00:22 INFO  ClientHandler:42 - ← /127.0.0.1:52822 | GET_ALL_SUPPLIERS
+2026-05-22 02:00:22 INFO  ClientHandler:47 - → /127.0.0.1:52822 | OK
+2026-05-22 02:00:22 INFO  ClientHandler:42 - ← /127.0.0.1:52822 | GET_ALL_CUSTOMERS
+2026-05-22 02:00:22 INFO  ClientHandler:47 - → /127.0.0.1:52822 | OK
+2026-05-22 02:00:22 INFO  ClientHandler:42 - ← /127.0.0.1:52822 | GET_ALL_ORDERS
+2026-05-22 02:00:22 INFO  ClientHandler:47 - → /127.0.0.1:52822 | OK
+2026-05-22 02:00:22 INFO  ClientHandler:42 - ← /127.0.0.1:52822 | GET_ALL_USERS
+2026-05-22 02:00:22 INFO  ClientHandler:47 - → /127.0.0.1:52822 | OK
+2026-05-22 02:01:02 INFO  ClientHandler:42 - ← /127.0.0.1:52822 | ADD_USER
+2026-05-22 02:01:02 INFO  ClientHandler:47 - → /127.0.0.1:52822 | OK
+2026-05-22 02:01:03 INFO  ClientHandler:42 - ← /127.0.0.1:52822 | GET_ALL_USERS
+2026-05-22 02:01:03 INFO  ClientHandler:47 - → /127.0.0.1:52822 | OK
+2026-05-22 02:02:04 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:52822: Read timed out
+2026-05-22 02:02:04 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:52822
+2026-05-22 02:06:44 INFO  ServerConfig:36 - Конфигурация загружена из classpath: server.properties
+2026-05-22 02:06:44 INFO  Server:90 - БД: jdbc:mysql://127.0.0.1:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
+2026-05-22 02:06:44 INFO  Server:44 - ══════════════════════════════════════════
+2026-05-22 02:06:44 INFO  Server:45 -   Сервер запущен на порту: 9090
+2026-05-22 02:06:44 INFO  Server:46 -   Потоков в пуле: 10
+2026-05-22 02:06:44 INFO  Server:47 - ══════════════════════════════════════════
+2026-05-22 02:06:49 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:52948
+2026-05-22 02:12:47 INFO  ServerConfig:36 - Конфигурация загружена из classpath: server.properties
+2026-05-22 02:12:47 INFO  Server:90 - БД: jdbc:mysql://127.0.0.1:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
+2026-05-22 02:12:47 INFO  Server:44 - ══════════════════════════════════════════
+2026-05-22 02:12:47 INFO  Server:45 -   Сервер запущен на порту: 9090
+2026-05-22 02:12:47 INFO  Server:46 -   Потоков в пуле: 10
+2026-05-22 02:12:47 INFO  Server:47 - ══════════════════════════════════════════
+2026-05-22 02:13:07 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:53078
+2026-05-22 02:13:09 INFO  ClientHandler:42 - ← /127.0.0.1:53078 | LOGIN
+2026-05-22 02:13:11 INFO  ConnectionPool:40 - Пул соединений создан: 10 подключений
+2026-05-22 02:13:11 INFO  SessionManager:33 - Создана сессия для: guest
+2026-05-22 02:13:11 INFO  StoreService:147 - Вход: guest [GUEST]
+2026-05-22 02:13:11 INFO  ClientHandler:47 - → /127.0.0.1:53078 | OK
+2026-05-22 02:13:12 INFO  ClientHandler:42 - ← /127.0.0.1:53078 | GET_ALL_PRODUCTS
+2026-05-22 02:13:12 INFO  ClientHandler:47 - → /127.0.0.1:53078 | OK
+2026-05-22 02:13:12 INFO  ClientHandler:42 - ← /127.0.0.1:53078 | GET_ALL_CATEGORIES
+2026-05-22 02:13:12 INFO  ClientHandler:47 - → /127.0.0.1:53078 | OK
+2026-05-22 02:13:12 INFO  ClientHandler:42 - ← /127.0.0.1:53078 | GET_ALL_SUPPLIERS
+2026-05-22 02:13:12 WARN  StoreService:99 - Отказ в доступе: Недостаточно прав. Требуется роль: EMPLOYEE или ADMIN
+2026-05-22 02:13:12 INFO  ClientHandler:47 - → /127.0.0.1:53078 | FORBIDDEN
+2026-05-22 02:13:14 INFO  ClientHandler:42 - ← /127.0.0.1:53078 | GET_ALL_CUSTOMERS
+2026-05-22 02:13:14 WARN  StoreService:99 - Отказ в доступе: Недостаточно прав. Требуется роль: EMPLOYEE или ADMIN
+2026-05-22 02:13:14 INFO  ClientHandler:47 - → /127.0.0.1:53078 | FORBIDDEN
+2026-05-22 02:13:20 INFO  ClientHandler:42 - ← /127.0.0.1:53078 | GET_ALL_ORDERS
+2026-05-22 02:13:20 WARN  StoreService:99 - Отказ в доступе: Недостаточно прав. Требуется роль: EMPLOYEE или ADMIN
+2026-05-22 02:13:20 INFO  ClientHandler:47 - → /127.0.0.1:53078 | FORBIDDEN
+2026-05-22 02:13:29 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:53078
+2026-05-22 02:16:44 INFO  ServerConfig:36 - Конфигурация загружена из classpath: server.properties
+2026-05-22 02:16:44 INFO  Server:90 - БД: jdbc:mysql://127.0.0.1:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
+2026-05-22 02:16:44 INFO  Server:44 - ══════════════════════════════════════════
+2026-05-22 02:16:44 INFO  Server:45 -   Сервер запущен на порту: 9090
+2026-05-22 02:16:44 INFO  Server:46 -   Потоков в пуле: 10
+2026-05-22 02:16:44 INFO  Server:47 - ══════════════════════════════════════════
+2026-05-22 02:17:01 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:53166
+2026-05-22 02:17:21 INFO  ClientHandler:42 - ← /127.0.0.1:53166 | LOGIN
+2026-05-22 02:17:23 INFO  ConnectionPool:40 - Пул соединений создан: 10 подключений
+2026-05-22 02:17:23 INFO  SessionManager:33 - Создана сессия для: guest
+2026-05-22 02:17:23 INFO  StoreService:147 - Вход: guest [GUEST]
+2026-05-22 02:17:23 INFO  ClientHandler:47 - → /127.0.0.1:53166 | OK
+2026-05-22 02:17:24 INFO  ClientHandler:42 - ← /127.0.0.1:53166 | GET_ALL_PRODUCTS
+2026-05-22 02:17:24 INFO  ClientHandler:47 - → /127.0.0.1:53166 | OK
+2026-05-22 02:17:24 INFO  ClientHandler:42 - ← /127.0.0.1:53166 | GET_ALL_CATEGORIES
+2026-05-22 02:17:24 INFO  ClientHandler:47 - → /127.0.0.1:53166 | OK
+2026-05-22 02:17:27 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:53166
+2026-05-22 02:17:39 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:53184
+2026-05-22 02:17:40 INFO  ClientHandler:42 - ← /127.0.0.1:53184 | LOGIN
+2026-05-22 02:17:40 INFO  SessionManager:33 - Создана сессия для: admin
+2026-05-22 02:17:40 INFO  StoreService:147 - Вход: admin [ADMIN]
+2026-05-22 02:17:40 INFO  ClientHandler:47 - → /127.0.0.1:53184 | OK
+2026-05-22 02:17:40 INFO  ClientHandler:42 - ← /127.0.0.1:53184 | GET_ALL_PRODUCTS
+2026-05-22 02:17:40 INFO  ClientHandler:47 - → /127.0.0.1:53184 | OK
+2026-05-22 02:17:40 INFO  ClientHandler:42 - ← /127.0.0.1:53184 | GET_ALL_CATEGORIES
+2026-05-22 02:17:40 INFO  ClientHandler:47 - → /127.0.0.1:53184 | OK
+2026-05-22 02:17:40 INFO  ClientHandler:42 - ← /127.0.0.1:53184 | GET_ALL_SUPPLIERS
+2026-05-22 02:17:40 INFO  ClientHandler:47 - → /127.0.0.1:53184 | OK
+2026-05-22 02:17:40 INFO  ClientHandler:42 - ← /127.0.0.1:53184 | GET_ALL_CUSTOMERS
+2026-05-22 02:17:40 INFO  ClientHandler:47 - → /127.0.0.1:53184 | OK
+2026-05-22 02:17:40 INFO  ClientHandler:42 - ← /127.0.0.1:53184 | GET_ALL_ORDERS
+2026-05-22 02:17:40 INFO  ClientHandler:47 - → /127.0.0.1:53184 | OK
+2026-05-22 02:17:40 INFO  ClientHandler:42 - ← /127.0.0.1:53184 | GET_ALL_USERS
+2026-05-22 02:17:40 INFO  ClientHandler:47 - → /127.0.0.1:53184 | OK
+2026-05-22 02:17:50 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:53184
+2026-05-22 02:17:57 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:53191
+2026-05-22 02:18:01 INFO  ClientHandler:42 - ← /127.0.0.1:53191 | LOGIN
+2026-05-22 02:18:01 INFO  SessionManager:33 - Создана сессия для: guest
+2026-05-22 02:18:01 INFO  StoreService:147 - Вход: guest [GUEST]
+2026-05-22 02:18:01 INFO  ClientHandler:47 - → /127.0.0.1:53191 | OK
+2026-05-22 02:18:02 INFO  ClientHandler:42 - ← /127.0.0.1:53191 | GET_ALL_PRODUCTS
+2026-05-22 02:18:02 INFO  ClientHandler:47 - → /127.0.0.1:53191 | OK
+2026-05-22 02:18:02 INFO  ClientHandler:42 - ← /127.0.0.1:53191 | GET_ALL_CATEGORIES
+2026-05-22 02:18:02 INFO  ClientHandler:47 - → /127.0.0.1:53191 | OK
+2026-05-22 02:18:09 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:53191
+2026-05-22 02:18:44 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:53197
+2026-05-22 02:19:44 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:53197: Read timed out
+2026-05-22 02:19:44 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:53197
+2026-05-22 02:44:44 INFO  ServerConfig:36 - Конфигурация загружена из classpath: server.properties
+2026-05-22 02:44:44 INFO  Server:90 - БД: jdbc:mysql://127.0.0.1:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
+2026-05-22 02:44:44 INFO  Server:44 - ══════════════════════════════════════════
+2026-05-22 02:44:44 INFO  Server:45 -   Сервер запущен на порту: 9090
+2026-05-22 02:44:44 INFO  Server:46 -   Потоков в пуле: 10
+2026-05-22 02:44:44 INFO  Server:47 - ══════════════════════════════════════════
+2026-05-22 02:44:55 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:53619
+2026-05-22 02:45:44 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | REGISTER
+2026-05-22 02:45:46 INFO  ConnectionPool:40 - Пул соединений создан: 10 подключений
+2026-05-22 02:45:46 INFO  StoreService:180 - Новый пользователь зарегистрирован: пидор
+2026-05-22 02:45:46 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:02 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | LOGIN
+2026-05-22 02:46:02 INFO  SessionManager:33 - Создана сессия для: пидор
+2026-05-22 02:46:02 INFO  StoreService:147 - Вход: пидор [EMPLOYEE]
+2026-05-22 02:46:02 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:02 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_PRODUCTS
+2026-05-22 02:46:02 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:02 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_CATEGORIES
+2026-05-22 02:46:02 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:02 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_SUPPLIERS
+2026-05-22 02:46:02 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:02 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_CUSTOMERS
+2026-05-22 02:46:02 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:02 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_ORDERS
+2026-05-22 02:46:02 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:20 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_PRODUCTS
+2026-05-22 02:46:21 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:22 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_CATEGORIES
+2026-05-22 02:46:22 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:24 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_PRODUCTS
+2026-05-22 02:46:24 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:26 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | LOGOUT
+2026-05-22 02:46:26 INFO  SessionManager:51 - Сессия завершена: пидор
+2026-05-22 02:46:26 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:37 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | LOGIN
+2026-05-22 02:46:37 INFO  SessionManager:33 - Создана сессия для: admin
+2026-05-22 02:46:37 INFO  StoreService:147 - Вход: admin [ADMIN]
+2026-05-22 02:46:37 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:37 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_PRODUCTS
+2026-05-22 02:46:37 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:37 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_CATEGORIES
+2026-05-22 02:46:37 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:37 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_SUPPLIERS
+2026-05-22 02:46:37 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:37 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_CUSTOMERS
+2026-05-22 02:46:37 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:37 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_ORDERS
+2026-05-22 02:46:37 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:37 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_USERS
+2026-05-22 02:46:37 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:42 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_CATEGORIES
+2026-05-22 02:46:42 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:46:42 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_SUPPLIERS
+2026-05-22 02:46:42 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:47:33 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | ADD_PRODUCT
+2026-05-22 02:47:33 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:47:34 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_PRODUCTS
+2026-05-22 02:47:34 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:48:12 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | ADD_CATEGORY
+2026-05-22 02:48:12 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:48:13 INFO  ClientHandler:42 - ← /127.0.0.1:53619 | GET_ALL_CATEGORIES
+2026-05-22 02:48:13 INFO  ClientHandler:47 - → /127.0.0.1:53619 | OK
+2026-05-22 02:49:13 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:53619: Read timed out
+2026-05-22 02:49:13 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:53619
+2026-05-22 02:50:28 INFO  ServerConfig:36 - Конфигурация загружена из classpath: server.properties
+2026-05-22 02:50:28 INFO  Server:90 - БД: jdbc:mysql://127.0.0.1:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
+2026-05-22 02:50:28 INFO  Server:44 - ══════════════════════════════════════════
+2026-05-22 02:50:28 INFO  Server:45 -   Сервер запущен на порту: 9090
+2026-05-22 02:50:28 INFO  Server:46 -   Потоков в пуле: 10
+2026-05-22 02:50:28 INFO  Server:47 - ══════════════════════════════════════════
+2026-05-22 02:50:40 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:53733
+2026-05-22 02:50:55 INFO  ClientHandler:42 - ← /127.0.0.1:53733 | LOGIN
+2026-05-22 02:50:57 INFO  ConnectionPool:40 - Пул соединений создан: 10 подключений
+2026-05-22 02:50:57 INFO  SessionManager:33 - Создана сессия для: admin
+2026-05-22 02:50:57 INFO  StoreService:147 - Вход: admin [ADMIN]
+2026-05-22 02:50:57 INFO  ClientHandler:47 - → /127.0.0.1:53733 | OK
+2026-05-22 02:50:57 INFO  ClientHandler:42 - ← /127.0.0.1:53733 | GET_ALL_PRODUCTS
+2026-05-22 02:50:57 INFO  ClientHandler:47 - → /127.0.0.1:53733 | OK
+2026-05-22 02:50:57 INFO  ClientHandler:42 - ← /127.0.0.1:53733 | GET_ALL_CATEGORIES
+2026-05-22 02:50:57 INFO  ClientHandler:47 - → /127.0.0.1:53733 | OK
+2026-05-22 02:50:57 INFO  ClientHandler:42 - ← /127.0.0.1:53733 | GET_ALL_SUPPLIERS
+2026-05-22 02:50:57 INFO  ClientHandler:47 - → /127.0.0.1:53733 | OK
+2026-05-22 02:50:57 INFO  ClientHandler:42 - ← /127.0.0.1:53733 | GET_ALL_CUSTOMERS
+2026-05-22 02:50:57 INFO  ClientHandler:47 - → /127.0.0.1:53733 | OK
+2026-05-22 02:50:57 INFO  ClientHandler:42 - ← /127.0.0.1:53733 | GET_ALL_ORDERS
+2026-05-22 02:50:57 INFO  ClientHandler:47 - → /127.0.0.1:53733 | OK
+2026-05-22 02:50:57 INFO  ClientHandler:42 - ← /127.0.0.1:53733 | GET_ALL_USERS
+2026-05-22 02:50:57 INFO  ClientHandler:47 - → /127.0.0.1:53733 | OK
+2026-05-22 02:51:51 INFO  ClientHandler:42 - ← /127.0.0.1:53733 | ADD_SUPPLIER
+2026-05-22 02:51:51 INFO  ClientHandler:47 - → /127.0.0.1:53733 | OK
+2026-05-22 02:51:52 INFO  ClientHandler:42 - ← /127.0.0.1:53733 | GET_ALL_SUPPLIERS
+2026-05-22 02:51:52 INFO  ClientHandler:47 - → /127.0.0.1:53733 | OK
+2026-05-22 02:52:52 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:53733: Read timed out
+2026-05-22 02:52:52 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:53733
+2026-05-22 02:57:31 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:53948
+2026-05-22 02:57:43 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | LOGIN
+2026-05-22 02:57:43 INFO  SessionManager:33 - Создана сессия для: admin
+2026-05-22 02:57:43 INFO  StoreService:147 - Вход: admin [ADMIN]
+2026-05-22 02:57:43 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:57:43 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_ALL_PRODUCTS
+2026-05-22 02:57:43 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:57:43 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_ALL_CATEGORIES
+2026-05-22 02:57:43 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:57:43 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_ALL_SUPPLIERS
+2026-05-22 02:57:43 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:57:43 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_ALL_CUSTOMERS
+2026-05-22 02:57:43 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:57:43 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_ALL_ORDERS
+2026-05-22 02:57:43 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:57:43 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_ALL_USERS
+2026-05-22 02:57:43 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:58:11 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | ADD_USER
+2026-05-22 02:58:11 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:58:12 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_ALL_USERS
+2026-05-22 02:58:12 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:58:14 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | LOGOUT
+2026-05-22 02:58:14 INFO  SessionManager:51 - Сессия завершена: admin
+2026-05-22 02:58:14 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:58:21 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | LOGIN
+2026-05-22 02:58:21 INFO  SessionManager:33 - Создана сессия для: 1
+2026-05-22 02:58:21 INFO  StoreService:147 - Вход: 1 [ADMIN]
+2026-05-22 02:58:21 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:58:21 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_ALL_PRODUCTS
+2026-05-22 02:58:21 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:58:21 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_ALL_CATEGORIES
+2026-05-22 02:58:21 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:58:21 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_ALL_SUPPLIERS
+2026-05-22 02:58:21 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:58:21 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_ALL_CUSTOMERS
+2026-05-22 02:58:21 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:58:21 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_ALL_ORDERS
+2026-05-22 02:58:21 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:58:21 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_ALL_USERS
+2026-05-22 02:58:21 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:58:29 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | DELETE_USER
+2026-05-22 02:58:29 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:58:30 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_ALL_USERS
+2026-05-22 02:58:30 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:58:40 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_SALES_REPORT
+2026-05-22 02:58:40 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:58:41 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_SALES_REPORT
+2026-05-22 02:58:41 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:58:45 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_ALL_CUSTOMERS
+2026-05-22 02:58:45 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:58:45 INFO  ClientHandler:42 - ← /127.0.0.1:53948 | GET_ALL_PRODUCTS
+2026-05-22 02:58:45 INFO  ClientHandler:47 - → /127.0.0.1:53948 | OK
+2026-05-22 02:59:46 WARN  ClientHandler:58 - Ошибка I/O с клиентом /127.0.0.1:53948: Read timed out
+2026-05-22 02:59:46 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:53948
+2026-05-22 03:09:34 INFO  ServerConfig:36 - Конфигурация загружена из classpath: server.properties
+2026-05-22 03:09:34 INFO  Server:90 - БД: jdbc:mysql://127.0.0.1:3306/stationery_store?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Europe/Minsk
+2026-05-22 03:09:34 INFO  Server:44 - ══════════════════════════════════════════
+2026-05-22 03:09:34 INFO  Server:45 -   Сервер запущен на порту: 9090
+2026-05-22 03:09:34 INFO  Server:46 -   Потоков в пуле: 10
+2026-05-22 03:09:34 INFO  Server:47 - ══════════════════════════════════════════
+2026-05-22 03:10:13 INFO  ClientHandler:31 - Подключён клиент: /127.0.0.1:54330
+2026-05-22 03:10:16 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | LOGIN
+2026-05-22 03:10:18 INFO  ConnectionPool:40 - Пул соединений создан: 10 подключений
+2026-05-22 03:10:18 INFO  SessionManager:33 - Создана сессия для: admin
+2026-05-22 03:10:18 INFO  StoreService:147 - Вход: admin [ADMIN]
+2026-05-22 03:10:18 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:10:18 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | GET_ALL_PRODUCTS
+2026-05-22 03:10:18 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:10:18 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | GET_ALL_CATEGORIES
+2026-05-22 03:10:18 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:10:18 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | GET_ALL_SUPPLIERS
+2026-05-22 03:10:18 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:10:18 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | GET_ALL_CUSTOMERS
+2026-05-22 03:10:18 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:10:18 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | GET_ALL_ORDERS
+2026-05-22 03:10:18 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:10:18 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | GET_ALL_USERS
+2026-05-22 03:10:18 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:10:25 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | GET_ALL_CUSTOMERS
+2026-05-22 03:10:25 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:10:25 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | GET_ALL_PRODUCTS
+2026-05-22 03:10:25 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:11:01 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | CREATE_ORDER
+2026-05-22 03:11:01 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:11:02 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | GET_ALL_ORDERS
+2026-05-22 03:11:02 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:11:27 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | GET_ALL_CUSTOMERS
+2026-05-22 03:11:27 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:11:27 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | GET_ALL_PRODUCTS
+2026-05-22 03:11:27 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:11:51 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | CREATE_ORDER
+2026-05-22 03:11:51 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:11:53 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | GET_ALL_ORDERS
+2026-05-22 03:11:53 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:11:57 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | GET_ORDER_ITEMS
+2026-05-22 03:11:57 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:12:02 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | GET_ALL_ORDERS
+2026-05-22 03:12:02 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:12:20 INFO  ClientHandler:42 - ← /127.0.0.1:54330 | LOGOUT
+2026-05-22 03:12:20 INFO  SessionManager:51 - Сессия завершена: admin
+2026-05-22 03:12:20 INFO  ClientHandler:47 - → /127.0.0.1:54330 | OK
+2026-05-22 03:12:22 INFO  ClientHandler:61 - Отключён клиент: /127.0.0.1:54330
